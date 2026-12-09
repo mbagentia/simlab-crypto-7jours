@@ -1,0 +1,55 @@
+{
+  "assets": {
+    "BTCEUR": {
+      "buys": 0,
+      "cash_eur": "100.00",
+      "closed_trades": 0,
+      "halted": false,
+      "initial_cash_eur": "100.00",
+      "last_observed_equity_eur": "100.00000000",
+      "last_quote_at": "2026-12-09T20:27:43.693000+00:00",
+      "max_drawdown_daily_fraction": "0",
+      "net_pnl_marked_eur": "0E-8",
+      "position_quantity": "0",
+      "total_fees_eur": "0",
+      "unresolved_position": false
+    },
+    "ETHEUR": {
+      "buys": 0,
+      "cash_eur": "100.00",
+      "closed_trades": 0,
+      "halted": false,
+      "initial_cash_eur": "100.00",
+      "last_observed_equity_eur": "100.00000000",
+      "last_quote_at": "2026-12-09T20:27:44.135000+00:00",
+      "max_drawdown_daily_fraction": "0",
+      "net_pnl_marked_eur": "0E-8",
+      "position_quantity": "0",
+      "total_fees_eur": "0",
+      "unresolved_position": false
+    },
+    "SOLEUR": {
+      "buys": 0,
+      "cash_eur": "100.00",
+      "closed_trades": 0,
+      "halted": false,
+      "initial_cash_eur": "100.00",
+      "last_observed_equity_eur": "100.00000000",
+      "last_quote_at": "2026-12-09T20:27:43.957000+00:00",
+      "max_drawdown_daily_fraction": "0",
+      "net_pnl_marked_eur": "0E-8",
+      "position_quantity": "0",
+      "total_fees_eur": "0",
+      "unresolved_position": false
+    }
+  },
+  "ends_at": "2026-12-16T20:27:48.892379+00:00",
+  "experiment_id": "week_2b3c20b41b2fe5747b7821a2fa4837970612a5a5bc3affe4e2641de6282c0134",
+  "gaps": [],
+  "last_tick_at": "2026-12-09T20:27:48.892379+00:00",
+  "last_tick_errors": 0,
+  "notice": "SIMULATION — AUCUN ARGENT RÉEL",
+  "quality_incomplete": false,
+  "started_at": "2026-12-09T20:27:48.892379+00:00",
+  "status": "running"
+}
