@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+# remote_state est volontairement versionné : état de simulation public.
