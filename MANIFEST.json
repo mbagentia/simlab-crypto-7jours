@@ -1,0 +1,56 @@
+{
+  "contains_local_market_data": false,
+  "contains_portfolio_state": false,
+  "files": {
+    ".github/workflows/simulation-week.yml": {
+      "bytes": 5158,
+      "sha256": "aaf783672e1a41321a991f59330a1834301878b4cfa25afa4a1485e8f320dcbf"
+    },
+    ".gitignore": {
+      "bytes": 113,
+      "sha256": "181a2ece4d54c5e29fc9f5a3e888c3941b06b6083821bee93b82fdd7a88b34f5"
+    },
+    "README.md": {
+      "bytes": 2318,
+      "sha256": "448f2d7ad74d927a8d80da5eeaf7339af9f3813914509c2581c736c63b8daa79"
+    },
+    "configs/btc_eur_v1_1.json": {
+      "bytes": 1228,
+      "sha256": "a1c5b92a46da7d5788f4cf5d849c762016a2704d8b177e03ea01731bc83e252b"
+    },
+    "docs/GITHUB_SEMAINE.md": {
+      "bytes": 5836,
+      "sha256": "d56e18d4e7611c3a68fe2d60c70d7dff4bca727345a302e302c81d3922d7629e"
+    },
+    "docs/SEMAINE_PROTOCOLE_v1.md": {
+      "bytes": 7044,
+      "sha256": "1c037dd743f449c8fb61f6c94a809b991d66bf906ed884e28e4ee0c80fbce458"
+    },
+    "simlab/__init__.py": {
+      "bytes": 103,
+      "sha256": "d5b629d502f341ecea880d79f0511bd8c89cca2d5a473f67cb77d71b2d47f155"
+    },
+    "simlab/domain.py": {
+      "bytes": 934,
+      "sha256": "3c344a1a8ac7249171dd08c44752b7ff91ffe007dbaa87fa96f944b7d2ddfe5a"
+    },
+    "simlab/engine.py": {
+      "bytes": 16748,
+      "sha256": "0d70ecbce219aa65323be7d72379ceb8e62a6726d8b9b64b91716882495133dc"
+    },
+    "simlab/week.py": {
+      "bytes": 26448,
+      "sha256": "d3cb53c43533dd577efbedd6273ce8a592bf4bada6e73ecaae93fc3b92b618b5"
+    },
+    "tests/__init__.py": {
+      "bytes": 43,
+      "sha256": "e1b18aff9dbffaf6952c6b6a78298f7e76b549c542898661cf4c1882937f6822"
+    },
+    "tests/test_week.py": {
+      "bytes": 16173,
+      "sha256": "e0146be23f8737b5320278ab3d9ce60530309908c19a42e7bfec5510d3398b32"
+    }
+  },
+  "notice": "SIMULATION — AUCUN ARGENT RÉEL",
+  "purpose": "Préparation seulement ; aucune publication ni initialisation distante"
+}
