@@ -7,7 +7,7 @@
       "halted": false,
       "initial_cash_eur": "100.00",
       "last_observed_equity_eur": "100.00000000",
-      "last_quote_at": "2026-12-09T20:28:20.761000+00:00",
+      "last_quote_at": "2026-12-10T09:00:27.625000+00:00",
       "max_drawdown_daily_fraction": "0",
       "net_pnl_marked_eur": "0E-8",
       "position_quantity": "0",
@@ -21,7 +21,7 @@
       "halted": false,
       "initial_cash_eur": "100.00",
       "last_observed_equity_eur": "100.00000000",
-      "last_quote_at": "2026-12-09T20:28:20.183000+00:00",
+      "last_quote_at": "2026-12-10T09:00:28.944000+00:00",
       "max_drawdown_daily_fraction": "0",
       "net_pnl_marked_eur": "0E-8",
       "position_quantity": "0",
@@ -35,7 +35,7 @@
       "halted": false,
       "initial_cash_eur": "100.00",
       "last_observed_equity_eur": "100.00000000",
-      "last_quote_at": "2026-12-09T20:28:31.615000+00:00",
+      "last_quote_at": "2026-12-10T09:00:35.684000+00:00",
       "max_drawdown_daily_fraction": "0",
       "net_pnl_marked_eur": "0E-8",
       "position_quantity": "0",
@@ -45,11 +45,35 @@
   },
   "ends_at": "2026-12-16T20:27:48.892379+00:00",
   "experiment_id": "week_2b3c20b41b2fe5747b7821a2fa4837970612a5a5bc3affe4e2641de6282c0134",
-  "gaps": [],
-  "last_tick_at": "2026-12-09T20:28:31.259908+00:00",
+  "gaps": [
+    {
+      "at": "2026-12-10T09:00:32.504497+00:00",
+      "reason": "interruption_ordonnanceur",
+      "seconds": 45121.244589
+    },
+    {
+      "at": "2026-12-10T09:00:32.504497+00:00",
+      "reason": "absence_observations",
+      "seconds": 45121.075547,
+      "symbol": "BTCEUR"
+    },
+    {
+      "at": "2026-12-10T09:00:32.504497+00:00",
+      "reason": "absence_observations",
+      "seconds": 45121.252723,
+      "symbol": "ETHEUR"
+    },
+    {
+      "at": "2026-12-10T09:00:32.504497+00:00",
+      "reason": "absence_observations",
+      "seconds": 45121.133528,
+      "symbol": "SOLEUR"
+    }
+  ],
+  "last_tick_at": "2026-12-10T09:00:32.504497+00:00",
   "last_tick_errors": 0,
   "notice": "SIMULATION — AUCUN ARGENT RÉEL",
-  "quality_incomplete": false,
+  "quality_incomplete": true,
   "started_at": "2026-12-09T20:27:48.892379+00:00",
   "status": "running"
 }
