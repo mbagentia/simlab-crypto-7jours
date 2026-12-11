@@ -1,7 +1,7 @@
-"""Contr�le ind�pendant des cycles fictifs, SQLite en lecture seule.
+"""Contrôle indépendant des cycles fictifs, SQLite en lecture seule.
 
-Seuls monitoring.json et monitoring.md sont �crits avec --write-monitoring.
-Le diagnostic ne d�clenche aucun achat et ne r�pare aucun �tat.
+Seuls monitoring.json et monitoring.md sont écrits avec --write-monitoring.
+Le diagnostic ne déclenche aucun achat et ne répare aucun état.
 """
 from __future__ import annotations
 
@@ -22,7 +22,7 @@ from simlab.week import SYMBOLS, TERMINAL, decode_snapshot
 UTC = timezone.utc
 D = Decimal
 ZERO = D("0")
-NOTICE = "SIMULATION � AUCUN ARGENT R�EL"
+NOTICE = "SIMULATION — AUCUN ARGENT RÉEL"
 NAMES = {"BTCEUR": "Bitcoin", "ETHEUR": "Ethereum", "SOLEUR": "Solana"}
 
 
@@ -52,7 +52,7 @@ def _round_step(value, step, mode):
 
 
 def _ledger(asset, events, initial, config):
-    """Rejoue uniquement les �v�nements comptables, sans appeler le moteur."""
+    """Rejoue uniquement les événements comptables, sans appeler le moteur."""
     cash, quantity, fees, slippage, realized = initial, ZERO, ZERO, ZERO, ZERO
     position = None
     buys = sales = 0
@@ -167,32 +167,32 @@ def _reason(asset, events, state, latest_tick, next_slot):
         if event.get("kind") in ("decision_bloquee", "entree_expiree", "entree_refusee"):
             return {"code": event["kind"], "text": "Le journal du dernier passage indique : " + event["kind"], "event": event}
     if state["status"] in TERMINAL:
-        return {"code": "terminee", "text": "Exp�rience termin�e ; aucun nouvel achat attendu."}
+        return {"code": "terminee", "text": "Expérience terminée ; aucun nouvel achat attendu."}
     if asset["halted"]:
-        return {"code": "arret_risque", "text": "Nouveaux achats arr�t�s par la limite de risque."}
+        return {"code": "arret_risque", "text": "Nouveaux achats arrêtés par la limite de risque."}
     for event in reversed(recent):
         if event.get("kind") in ("achat_simule", "vente_simulee"):
-            return {"code": event["kind"], "text": "Une op�ration fictive est enregistr�e au dernier passage.", "event": event}
+            return {"code": event["kind"], "text": "Une opération fictive est enregistrée au dernier passage.", "event": event}
     if asset.get("position"):
-        return {"code": "position_existante", "text": "Position d�tenue : contr�le du stop et de la dur�e � chaque passage."}
-    return {"code": "attente_creneau", "text": "Portefeuille � plat ; prochain cr�neau indiqu� : " + str(next_slot) + "."}
+        return {"code": "position_existante", "text": "Position détenue : contrôle du stop et de la durée à chaque passage."}
+    return {"code": "attente_creneau", "text": "Portefeuille à plat ; prochain créneau indiqué : " + str(next_slot) + "."}
 
 
 def inspect_cycles(directory, *, now=None, stale_after_seconds=1200):
     directory = Path(directory)
     now = _dt(now or datetime.now(UTC))
     if stale_after_seconds <= 0:
-        raise ValueError("Seuil de fra�cheur positif requis")
+        raise ValueError("Seuil de fraîcheur positif requis")
     database = directory / "week.sqlite"
     if not database.is_file():
-        raise ValueError("Base de cycles absente ; aucune initialisation effectu�e")
+        raise ValueError("Base de cycles absente ; aucune initialisation effectuée")
     with closing(sqlite3.connect(database.resolve().as_uri() + "?mode=ro", uri=True)) as connection:
         connection.row_factory = sqlite3.Row
         connection.execute("BEGIN")
         integrity = [row[0] for row in connection.execute("PRAGMA quick_check")]
         record = connection.execute("SELECT freeze,state FROM experiment WHERE id=1").fetchone()
         if record is None:
-            raise ValueError("Exp�rience non initialis�e")
+            raise ValueError("Expérience non initialisée")
         freeze, state = json.loads(record["freeze"]), json.loads(record["state"])
         events = [json.loads(row[0]) for row in connection.execute("SELECT event_json FROM events ORDER BY id")]
         observations = [dict(row) for row in connection.execute("SELECT id,received_at,symbol,raw_json,error FROM observations ORDER BY id")]
@@ -230,12 +230,12 @@ def inspect_cycles(directory, *, now=None, stale_after_seconds=1200):
         "last_tick_age_seconds": tick_age, "stale_after_seconds": stale_after_seconds,
         "scheduler_gap_count": sum(gap.get("reason") == "interruption_ordonnanceur" for gap in state["gaps"]),
         "persistence": persistence,
-        "persistence_scope": "Coh�rence locale SQLite/exports seulement ; un commit/push GitHub r�ussi doit �tre v�rifi� s�par�ment.",
+        "persistence_scope": "Cohérence locale SQLite/exports seulement ; un commit/push GitHub réussi doit être vérifié séparément.",
         "assets": {}, "current_issues": issues,
-        "limitations": ["Les frais et le slippage sont d�j� inclus dans le r�sultat net ; ne pas les d�duire une seconde fois.",
-            "Le r�sultat latent valorise la position au dernier prix public, sans frais hypoth�tiques de vente future.",
-            "Les interruptions restent visibles ; ce contr�le local ne prouve pas une cadence future.",
-            "Les stops sont observ�s aux passages, sans garantie du prix ni de la perte maximale."]}
+        "limitations": ["Les frais et le slippage sont déjà inclus dans le résultat net ; ne pas les déduire une seconde fois.",
+            "Le résultat latent valorise la position au dernier prix public, sans frais hypothétiques de vente future.",
+            "Les interruptions restent visibles ; ce contrôle local ne prouve pas une cadence future.",
+            "Les stops sont observés aux passages, sans garantie du prix ni de la perte maximale."]}
     for symbol in SYMBOLS:
         if symbol not in state["assets"]:
             continue
@@ -302,23 +302,23 @@ def inspect_cycles(directory, *, now=None, stale_after_seconds=1200):
 
 
 def markdown(report):
-    lines = ["# " + NOTICE, "", "Contr�le des cycles : **" + report["current_health"] + "**.",
+    lines = ["# " + NOTICE, "", "Contrôle des cycles : **" + report["current_health"] + "**.",
         "Inspection UTC : " + report["inspected_at"] + ". Dernier passage : " + report["last_tick_at"] + ".",
         "Fin : " + report["ends_at"] + ". Historique incomplet : **" + str(report["quality_incomplete"]) + "**.", "",
-        "| Actif | Portefeuille | Gain/perte net | R�alis� | Latent | Frais | Slippage et arrondis | Achats | Ventes | Cycles cl�tur�s |",
+        "| Actif | Portefeuille | Gain/perte net | Réalisé | Latent | Frais | Slippage et arrondis | Achats | Ventes | Cycles clôturés |",
         "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |"]
     for asset in report["assets"].values():
-        lines.append(f"| {asset['name']} | {D(asset['equity_eur']):.2f} � | {D(asset['net_pnl_eur']):+.4f} � | {D(asset['realized_pnl_eur']):+.4f} � | {D(asset['unrealized_pnl_eur']):+.4f} � | {D(asset['total_fees_eur']):.2f} � | {D(asset['total_slippage_eur']):.4f} � | {asset['accounting']['buys']} | {asset['accounting']['sales']} | {asset['accounting']['closed_round_trips']} |")
-    lines += ["", "Les co�ts sont d�j� inclus dans le gain/perte net. Op�rations = achats + ventes.", ""]
+        lines.append(f"| {asset['name']} | {D(asset['equity_eur']):.2f} € | {D(asset['net_pnl_eur']):+.4f} € | {D(asset['realized_pnl_eur']):+.4f} € | {D(asset['unrealized_pnl_eur']):+.4f} € | {D(asset['total_fees_eur']):.2f} € | {D(asset['total_slippage_eur']):.4f} € | {asset['accounting']['buys']} | {asset['accounting']['sales']} | {asset['accounting']['closed_round_trips']} |")
+    lines += ["", "Les coûts sont déjà inclus dans le gain/perte net. Opérations = achats + ventes.", ""]
     for asset in report["assets"].values():
-        lines += [f"- **{asset['name']}** : {asset['cash_eur']} EUR en liquidit�s ; quantit� d�tenue {asset['position_quantity']}. Dernier prix {asset['last_price_eur']} EUR au {asset['last_quote_at']}.",
-                  "  " + asset["decision_context"]["text"] + " Prochain cr�neau : " + str(asset["next_slot_at"]) + "."]
-        for label, key in (("Dernier achat", "last_buy"), ("Derni�re vente", "last_sale")):
+        lines += [f"- **{asset['name']}** : {asset['cash_eur']} EUR en liquidités ; quantité détenue {asset['position_quantity']}. Dernier prix {asset['last_price_eur']} EUR au {asset['last_quote_at']}.",
+                  "  " + asset["decision_context"]["text"] + " Prochain créneau : " + str(asset["next_slot_at"]) + "."]
+        for label, key in (("Dernier achat", "last_buy"), ("Dernière vente", "last_sale")):
             event = asset["accounting"][key]
             if event:
-                lines.append(f"  {label} : {event['observed_at']}, quantit� {event['quantity']}, prix simul� {event['price']} EUR, frais {event['fee']} EUR.")
-    lines += ["", "Coh�rence de la comptabilit� et des exports : " +
-        ("v�rifi�e" if all(report["persistence"].values()) and all(a["accounting"]["consistent"] for a in report["assets"].values()) else "anomalie d�tect�e") + ".",
+                lines.append(f"  {label} : {event['observed_at']}, quantité {event['quantity']}, prix simulé {event['price']} EUR, frais {event['fee']} EUR.")
+    lines += ["", "Cohérence de la comptabilité et des exports : " +
+        ("vérifiée" if all(report["persistence"].values()) and all(a["accounting"]["consistent"] for a in report["assets"].values()) else "anomalie détectée") + ".",
         report["persistence_scope"], "", "Anomalies actuelles : " + (", ".join(report["current_issues"]) or "aucune"), ""]
     lines.extend(report["limitations"])
     return "\n".join(lines) + "\n"
@@ -334,7 +334,7 @@ def main(argv=None):
     for stream in (sys.stdout, sys.stderr):
         if hasattr(stream, "reconfigure"):
             stream.reconfigure(encoding="utf-8")
-    parser = argparse.ArgumentParser(description=NOTICE + " � contr�le ind�pendant des cycles")
+    parser = argparse.ArgumentParser(description=NOTICE + " — contrôle indépendant des cycles")
     parser.add_argument("--directory", type=Path, default=Path("remote_cycles"))
     parser.add_argument("--now", help="Horodatage UTC d'inspection reproductible")
     parser.add_argument("--stale-after-seconds", type=int, default=1200)
