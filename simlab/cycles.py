@@ -1,4 +1,4 @@
-"""SIMULATION � AUCUN ARGENT R�EL. Cycles distincts, sans ordre ni compte."""
+"""SIMULATION — AUCUN ARGENT RÉEL. Cycles distincts, sans ordre ni compte."""
 from __future__ import annotations
 
 import argparse
@@ -51,7 +51,7 @@ def _config():
         if config.get(key) != value or type(config.get(key)) is not type(value):
             raise ValueError(f"Configuration cycles interdite : {key}")
     if _dt(config["ends_at"]) != END_AT:
-        raise ValueError("�ch�ance absolue des cycles modifi�e")
+        raise ValueError("Échéance absolue des cycles modifiée")
     return config
 
 
@@ -61,7 +61,7 @@ def _record(connection):
         return None
     freeze, state = map(json.loads, row)
     if not freeze["experiment_id"].startswith("cycles_") or freeze["config"]["strategy_version"] != VERSION:
-        raise ValueError("Ce r�pertoire appartient � une autre exp�rience ; aucun changement")
+        raise ValueError("Ce répertoire appartient à une autre expérience ; aucun changement")
     return freeze, state
 
 
@@ -132,21 +132,21 @@ def _export(directory, connection, freeze, state):
     transactions = [e for e in events if e["kind"] in ("achat_simule", "vente_simulee")]
     _write(directory, "transactions.json", _json({"notice": NOTICE, "experiment_id": freeze["experiment_id"],
                                                 "transactions": transactions}) + "\n")
-    lines = ["# " + NOTICE, "", "Exp�rience s�par�e : achats toutes les six heures, d�tention quatre heures au plus hors retard d'observation.", "",
-             f"Statut : **{state['status']}** ; d�but : {freeze['started_at']} ; fin : {freeze['ends_at']}.",
+    lines = ["# " + NOTICE, "", "Expérience séparée : achats toutes les six heures, détention quatre heures au plus hors retard d'observation.", "",
+             f"Statut : **{state['status']}** ; début : {freeze['started_at']} ; fin : {freeze['ends_at']}.",
              f"Dernier passage : {state.get('last_tick_at')} ; erreurs courantes : {state.get('last_tick_errors', 0)}.", "",
-             "| Actif | Valeur | Gain/perte net marqu� | R�alis� | Latent | Frais | Slippage et arrondi | Achats | Ventes | Op�rations |",
+             "| Actif | Valeur | Gain/perte net marqué | Réalisé | Latent | Frais | Slippage et arrondi | Achats | Ventes | Opérations |",
              "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |"]
     for symbol, a in summary["assets"].items():
         numbers = [a[k] for k in ("last_observed_equity_eur", "net_pnl_marked_eur", "realized_pnl_eur",
                                   "unrealized_pnl_eur", "total_fees_eur", "total_slippage_eur")]
         lines.append("| " + symbol + " | " + " | ".join(f"{D(v):.4f} EUR" for v in numbers)
                      + f" | {a['buys']} | {a['sales']} | {a['operations']} |")
-    lines += ["", "Les frais et le slippage sont d�j� d�duits du r�sultat net. Le latent inclut les frais d'entr�e, sans frais de vente futurs invent�s.",
-              "Le slippage indiqu� inclut l'arrondi au tick. La valeur d'une position ouverte est marqu�e au dernier prix observ�, pas encaiss�e.",
-              "Les prix de march�, les re�us de collecte et chaque achat/vente sont conserv�s dans transactions.json et SQLite.",
-              "Les stops sont observ�s uniquement aux passages ; les co�ts et lots sont hypoth�tiques. La r�f�rence cash est 100 EUR par actif.",
-              f"Qualit� incompl�te : {state['quality_incomplete']} ; anomalies/p�riodes manqu�es : {len(state['gaps'])}."]
+    lines += ["", "Les frais et le slippage sont déjà déduits du résultat net. Le latent inclut les frais d'entrée, sans frais de vente futurs inventés.",
+              "Le slippage indiqué inclut l'arrondi au tick. La valeur d'une position ouverte est marquée au dernier prix observé, pas encaissée.",
+              "Les prix de marché, les reçus de collecte et chaque achat/vente sont conservés dans transactions.json et SQLite.",
+              "Les stops sont observés uniquement aux passages ; les coûts et lots sont hypothétiques. La référence cash est 100 EUR par actif.",
+              f"Qualité incomplète : {state['quality_incomplete']} ; anomalies/périodes manquées : {len(state['gaps'])}."]
     _write(directory, "report.md", "\n".join(lines) + "\n")
     return summary
 
@@ -160,13 +160,13 @@ def initialize(directory, *, now=None, client=None):
         if record:
             freeze, state = record
             if freeze["source_hashes"] != _fingerprint():
-                raise ValueError("Sources modifi�es depuis le gel cycles ; aucun reset")
+                raise ValueError("Sources modifiées depuis le gel cycles ; aucun reset")
             connection.commit()
             _restore_freeze(directory, freeze)
             return _export(directory, connection, freeze, state)
         config = _config()
         if now >= END_AT:
-            raise ValueError("Initialisation apr�s l'�ch�ance refus�e")
+            raise ValueError("Initialisation après l'échéance refusée")
         fingerprints = _fingerprint()
         snapshots = {}
         try:
@@ -174,9 +174,9 @@ def initialize(directory, *, now=None, client=None):
                 snapshots[symbol] = _fetch(connection, client, symbol, now)
             started = max(o["observed_at"] for o in snapshots.values())
             if started >= END_AT:
-                raise ValueError("Pr�paration termin�e apr�s l'�ch�ance")
+                raise ValueError("Préparation terminée après l'échéance")
             if fingerprints != _fingerprint():
-                raise ValueError("Sources modifi�es pendant la pr�paration")
+                raise ValueError("Sources modifiées pendant la préparation")
         except Exception:
             connection.commit()  # Constats seulement, aucun portefeuille partiel.
             raise
@@ -238,7 +238,7 @@ def _process(connection, symbol, asset, observed, freeze):
             sold = True
     slot = int((observed_at - start).total_seconds()) // config["cycle_seconds"]
     if slot < 0:
-        raise ValueError("Observation ant�rieure au d�part commun")
+        raise ValueError("Observation antérieure au départ commun")
     slot_start = start + timedelta(seconds=slot * config["cycle_seconds"])
     if slot > asset["last_seen_slot"]:
         skipped = slot - asset["last_seen_slot"] - 1
@@ -261,7 +261,7 @@ def _process(connection, symbol, asset, observed, freeze):
     entry = fill_price(reference, "buy", config)
     stop = floor_step(entry * (1 - D(config["stop_fraction"])), D(config["price_tick"]))
     if stop <= 0 or reference <= stop:
-        raise ValueError("Stop non valide pour l'entr�e")
+        raise ValueError("Stop non valide pour l'entrée")
     cash = D(asset["cash"])
     quantity, reason, estimated = size_position(cash, cash, entry, stop, config)
     if not quantity:
@@ -283,8 +283,8 @@ def _process(connection, symbol, asset, observed, freeze):
            stop=stop)
     _mark(asset, reference, config)
     if asset["halted"]:
-        # Les frais de cette entr�e peuvent eux-m�mes faire franchir le seuil.
-        # Le prix frais est d�j� disponible : ne pas reporter la liquidation.
+        # Les frais de cette entrée peuvent eux-mêmes faire franchir le seuil.
+        # Le prix frais est déjà disponible : ne pas reporter la liquidation.
         _sell(connection, symbol, asset, observed, "arret_drawdown_apres_frais", config)
         _mark(asset, reference, config)
 
@@ -296,16 +296,16 @@ def tick(directory, *, now=None, client=None):
         connection.execute("BEGIN IMMEDIATE")
         record = _record(connection)
         if not record:
-            raise ValueError("Cycles non initialis�s : ex�cuter init explicitement")
+            raise ValueError("Cycles non initialisés : exécuter init explicitement")
         freeze, state = record
         if state["status"] in TERMINAL:
             connection.commit()
             return _export(directory, connection, freeze, state)
         if freeze["source_hashes"] != _fingerprint():
-            raise ValueError("Sources modifi�es depuis le gel cycles ; aucun reset")
+            raise ValueError("Sources modifiées depuis le gel cycles ; aucun reset")
         _restore_freeze(directory, freeze)
         if now < _dt(state["last_tick_at"]):
-            raise ValueError("Horloge revenue dans le pass�")
+            raise ValueError("Horloge revenue dans le passé")
         config, end = freeze["config"], _dt(freeze["ends_at"])
         state["last_tick_errors"] = 0
         gap = (now - _dt(state["last_tick_at"])).total_seconds()
@@ -328,9 +328,9 @@ def tick(directory, *, now=None, client=None):
                 try:
                     observed = _fetch(connection, client, symbol, now)
                     if observed["observed_at"] < _dt(asset["last_success_at"]):
-                        raise ValueError("Observation revenue dans le pass�")
+                        raise ValueError("Observation revenue dans le passé")
                     if asset["position"] and observed["quote_at"] < _dt(asset["position"]["entry_at"]):
-                        raise ValueError("Prix de sortie potentiel ant�rieur � l'achat")
+                        raise ValueError("Prix de sortie potentiel antérieur à l'achat")
                     connection.execute("SAVEPOINT cycle_decisions")
                     savepoint = True
                     elapsed = (observed["observed_at"] - _dt(asset["last_success_at"])).total_seconds()
@@ -340,9 +340,9 @@ def tick(directory, *, now=None, client=None):
                                               "reason": "absence_observations", "seconds": elapsed})
                     if observed["observed_at"] >= end:
                         if observed["observed_at"] > limit:
-                            raise ValueError("R�ception hors fen�tre de liquidation finale")
+                            raise ValueError("Réception hors fenêtre de liquidation finale")
                         if asset["position"] and observed["quote_at"] < end:
-                            raise ValueError("Prix de liquidation ant�rieur � l'�ch�ance")
+                            raise ValueError("Prix de liquidation antérieur à l'échéance")
                         asset["last_price"], asset["last_quote_at"] = str(observed["price"]), observed["quote_at"].isoformat()
                         _mark(asset, observed["price"], config)
                         if asset["position"]:
@@ -363,7 +363,7 @@ def tick(directory, *, now=None, client=None):
                     state["gaps"].append({"at": now.isoformat(), "symbol": symbol, "reason": str(exc)})
                     _event(connection, now, symbol, "decision_bloquee", reason=str(exc))
             if now >= end:
-                # Une cotation d�faillante ne rend pas terminale une position encore liquidable.
+                # Une cotation défaillante ne rend pas terminale une position encore liquidable.
                 state["status"] = ("closing" if any(a["position"] for a in state["assets"].values()) else
                                    "completed_incomplete" if state["quality_incomplete"] else "completed")
         state["last_tick_at"] = now.isoformat()
@@ -385,7 +385,7 @@ def main(argv=None):
     for stream in (sys.stdout, sys.stderr):
         if hasattr(stream, "reconfigure"):
             stream.reconfigure(encoding="utf-8")
-    parser = argparse.ArgumentParser(description=NOTICE + " � cycles autonomes s�par�s")
+    parser = argparse.ArgumentParser(description=NOTICE + " — cycles autonomes séparés")
     parser.add_argument("command", choices=("init", "tick", "status"))
     parser.add_argument("--directory", type=Path, default=ROOT / "artefacts" / "cycles")
     args = parser.parse_args(argv)
@@ -394,7 +394,7 @@ def main(argv=None):
         print(_json(result))
         return 3 if args.command == "tick" and result.get("last_tick_errors", 0) else 0
     except (ValueError, KeyError, OSError, ArithmeticError, sqlite3.Error) as exc:
-        print("SIMULATION BLOQU�E : " + str(exc), file=sys.stderr)
+        print("SIMULATION BLOQUÉE : " + str(exc), file=sys.stderr)
         return 2
 
 
