@@ -13,10 +13,13 @@ limites de risque et conditions de fraîcheur sont dans la
 
 ## État du suivi au 11 décembre 2026
 
-Le suivi est **incomplet** : le calendrier GitHub n'a pas tenu la cadence prévue.
-Une reprise manuelle a actualisé les trois actifs sans réinitialiser les
-portefeuilles. Le déclencheur externe gratuit est préparé ; sa connexion et sa
-validation restent nécessaires. Voir [le constat et la réparation](docs/REPARATION_PLANIFICATION.md).
+Le déclencheur externe gratuit cron-job.org est **activé et vérifié**. Les deux
+passages programmés du 11 décembre à 15:07 et 15:22 Paris ont réussi, avec
+nouvelles observations pour Bitcoin, Ethereum et Solana et deux sauvegardes
+distinctes. Voir les [preuves de fonctionnement](docs/REPARATION_PLANIFICATION.md).
+
+L'historique reste **incomplet** à cause des interruptions antérieures du
+calendrier GitHub. Celui-ci a été retiré ; aucun portefeuille n'a été réinitialisé.
 
 Le [diagnostic de collecte et de décisions](remote_state/monitoring.md) est
 désormais généré après chaque passage. Il distingue le résultat du portefeuille
@@ -38,12 +41,15 @@ les observations et les résultats enregistrés seront publics.
 L'expérience est déjà initialisée du 9 au 16 décembre 2026 à 21:27:48 Paris.
 Utiliser **tick** pour reprendre et **status** pour consulter ; conserver les
 portefeuilles et leur échéance. Le [guide initial](docs/GITHUB_SEMAINE.md) reste
-disponible comme référence. Le nouveau déclencheur externe nécessite un accès
-GitHub limité, configuré uniquement dans son interface privée.
+disponible comme référence. Le déclencheur externe utilise un jeton limité au
+seul dépôt, Actions en lecture/écriture et métadonnées en lecture, expirant le
+17 décembre. Le secret reste dans l'interface privée de cron-job.org.
+Le calendrier externe expire le 16 décembre à 22:00 Paris.
 
-Les passages sont programmés toutes les quinze minutes pendant sept jours,
-même si votre ordinateur est éteint. GitHub peut retarder ou supprimer un
-passage : **ce n'est pas un fonctionnement ininterrompu garanti**. Les stops
+Les passages sont programmés aux minutes 7, 22, 37 et 52 de chaque heure jusqu'à
+la fin de l'expérience, même si votre ordinateur est éteint. cron-job.org et
+GitHub peuvent subir des retards ou des pannes : **la ponctualité absolue n'est
+pas garantie**. Les stops
 sont observés aux passages ; les interruptions et positions éventuellement
 non liquidées sont signalées. Aucun résultat n'autorise un passage au réel.
 
