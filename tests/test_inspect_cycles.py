@@ -1,4 +1,4 @@
-"""Contr�le ind�pendant des achats fictifs, co�ts et sauvegardes des cycles."""
+"""Contrôle indépendant des achats fictifs, coûts et sauvegardes des cycles."""
 from contextlib import closing, redirect_stdout
 from datetime import datetime, timedelta, timezone
 from decimal import Decimal as D
@@ -76,7 +76,7 @@ class InspectCyclesTests(unittest.TestCase):
             self.assertLess(D(asset["net_pnl_eur"]), 0)
             self.assertEqual(asset["decision_context"]["code"], "achat_simule")
             self.assertEqual(accounting["last_buy"]["observed_at"], FIRST.isoformat())
-        self.assertIn("d�j� inclus", markdown(report))
+        self.assertIn("déjà inclus", markdown(report))
 
     def test_sale_and_next_cycle_keep_realized_and_unrealized_distinct(self):
         tick(self.directory, now=FIRST, client=FakeClient())
