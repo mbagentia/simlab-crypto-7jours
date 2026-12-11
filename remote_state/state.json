@@ -6,10 +6,10 @@
       "closed_trades": 0,
       "fees": "0",
       "halted": false,
-      "last_price": "43179.73000000",
-      "last_quote_at": "2026-12-11T13:45:04.242000+00:00",
+      "last_price": "43181.69000000",
+      "last_quote_at": "2026-12-11T13:45:54.451000+00:00",
       "last_signal_bar": "2026-12-10T00:00:00+00:00",
-      "last_success_at": "2026-12-11T13:45:07.433735+00:00",
+      "last_success_at": "2026-12-11T13:46:00.775372+00:00",
       "max_dd": "0",
       "peak": "100.00",
       "position": null
@@ -20,10 +20,10 @@
       "closed_trades": 0,
       "fees": "0",
       "halted": false,
-      "last_price": "1348.77000000",
-      "last_quote_at": "2026-12-11T02:32:49.316000+00:00",
+      "last_price": "1339.28000000",
+      "last_quote_at": "2026-12-11T13:45:40.326000+00:00",
       "last_signal_bar": "2026-12-10T00:00:00+00:00",
-      "last_success_at": "2026-12-11T02:33:03.349733+00:00",
+      "last_success_at": "2026-12-11T13:46:02.651721+00:00",
       "max_dd": "0",
       "peak": "100.00",
       "position": null
@@ -34,10 +34,10 @@
       "closed_trades": 0,
       "fees": "0",
       "halted": false,
-      "last_price": "52.88000000",
-      "last_quote_at": "2026-12-11T13:45:05.167000+00:00",
+      "last_price": "52.90000000",
+      "last_quote_at": "2026-12-11T13:45:54.509000+00:00",
       "last_signal_bar": "2026-12-10T00:00:00+00:00",
-      "last_success_at": "2026-12-11T13:45:10.629473+00:00",
+      "last_success_at": "2026-12-11T13:46:04.504325+00:00",
       "max_dd": "0",
       "peak": "100.00",
       "position": null
@@ -111,10 +111,16 @@
       "reason": "absence_observations",
       "seconds": 40325.299289,
       "symbol": "SOLEUR"
+    },
+    {
+      "at": "2026-12-11T13:45:58.930890+00:00",
+      "reason": "absence_observations",
+      "seconds": 40379.301988,
+      "symbol": "ETHEUR"
     }
   ],
-  "last_tick_at": "2026-12-11T13:45:05.820835+00:00",
-  "last_tick_errors": 1,
+  "last_tick_at": "2026-12-11T13:45:58.930890+00:00",
+  "last_tick_errors": 0,
   "quality_incomplete": true,
   "status": "running"
 }

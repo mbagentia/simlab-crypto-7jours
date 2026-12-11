@@ -14,4 +14,4 @@ Les valeurs sont celles des dernières observations validées, pas nécessaireme
 Un historique avec interruption, prix manquant ou position résiduelle est incomplet. Les stops sont vérifiés uniquement lors des passages.
 Les coûts sont hypothétiques ; sept jours ne démontrent pas la rentabilité d'une stratégie.
 
-Qualité incomplète : True ; anomalies/périodes manquées : 12.
+Qualité incomplète : True ; anomalies/périodes manquées : 13.
