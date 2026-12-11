@@ -1,0 +1,28 @@
+{
+  "job": {
+    "title": "SIMULATION BTC ETH SOL — passage toutes les 15 minutes",
+    "enabled": false,
+    "url": "https://api.github.com/repos/mbagentia/simlab-crypto-7jours/actions/workflows/simulation-week.yml/dispatches",
+    "requestMethod": 1,
+    "saveResponses": true,
+    "requestTimeout": 30,
+    "redirectSuccess": false,
+    "schedule": {
+      "timezone": "Europe/Paris",
+      "expiresAt": 20261216220000,
+      "hours": [-1],
+      "mdays": [-1],
+      "minutes": [7, 22, 37, 52],
+      "months": [-1],
+      "wdays": [-1]
+    },
+    "extendedData": {
+      "headers": {
+        "Accept": "application/vnd.github+json",
+        "Content-Type": "application/json",
+        "Authorization": "Bearer JETON_LIMITE_A_SAISIR_DANS_L_INTERFACE_PRIVEE"
+      },
+      "body": "{\"ref\":\"main\",\"inputs\":{\"operation\":\"tick\"}}"
+    }
+  }
+}
