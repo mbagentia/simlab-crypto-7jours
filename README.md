@@ -11,17 +11,35 @@ ne remplit aucune transaction à une ouverture passée. Les hypothèses,
 limites de risque et conditions de fraîcheur sont dans la
 [fiche figée](docs/SEMAINE_PROTOCOLE_v1.md).
 
-## Avant le démarrage
+## État du suivi au 11 décembre 2026
+
+Le suivi est **incomplet** : le calendrier GitHub n'a pas tenu la cadence prévue.
+Une reprise manuelle a actualisé les trois actifs sans réinitialiser les
+portefeuilles. Le déclencheur externe gratuit est préparé ; sa connexion et sa
+validation restent nécessaires. Voir [le constat et la réparation](docs/REPARATION_PLANIFICATION.md).
+
+Le [diagnostic de collecte et de décisions](remote_state/monitoring.md) est
+désormais généré après chaque passage. Il distingue le résultat du portefeuille
+de la variation du prix du marché, et affiche les dernières collectes et les
+raisons observables d'attente. Sa date doit être vérifiée : un ancien rapport
+« ok » ne prouve pas une collecte actuelle.
+
+Le manifeste initial décrit le paquet publié le 9 décembre ; les ajouts de
+diagnostic et de planification du 11 décembre sont conservés dans l'historique
+Git. Les cinq fichiers du moteur, de la configuration et du protocole gelés
+restent inchangés.
+
+## Configuration du déploiement
 
 Ce dépôt doit rester **public** et utiliser uniquement le runner standard
 GitHub `ubuntu-24.04`. Le workflow refuse les dépôts privés. Le code,
 les observations et les résultats enregistrés seront publics.
 
-La publication seule ne démarre pas la semaine. Lire
-[le guide d'activation et les limites](docs/GITHUB_SEMAINE.md), puis lancer
-manuellement **Actions → Simulation fictive pendant sept jours → Run workflow → init**.
-Vérifier que l'initialisation a réussi et que `remote_state/status.json`
-contient un départ et une fin. Aucun secret supplémentaire n'est requis.
+L'expérience est déjà initialisée du 9 au 16 décembre 2026 à 21:27:48 Paris.
+Utiliser **tick** pour reprendre et **status** pour consulter ; conserver les
+portefeuilles et leur échéance. Le [guide initial](docs/GITHUB_SEMAINE.md) reste
+disponible comme référence. Le nouveau déclencheur externe nécessite un accès
+GitHub limité, configuré uniquement dans son interface privée.
 
 Les passages sont programmés toutes les quinze minutes pendant sept jours,
 même si votre ordinateur est éteint. GitHub peut retarder ou supprimer un
