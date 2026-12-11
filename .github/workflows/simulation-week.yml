@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       operation:
-        description: "cycles_init d�marre l'exp�rience active s�par�e ; tick reprend les exp�riences ; status consulte"
+        description: "cycles_init démarre l'expérience active séparée ; tick reprend les expériences ; status consulte"
         type: choice
         required: true
         default: status
@@ -13,8 +13,8 @@ on:
           - tick
           - status
           - cycles_init
-  # D�clenchements externes cron-job.org aux minutes 7, 22, 37 et 52.
-  # Le calendrier interne GitHub est retir� apr�s validation du premier passage externe.
+  # Déclenchements externes cron-job.org aux minutes 7, 22, 37 et 52.
+  # Le calendrier interne GitHub est retiré après validation du premier passage externe.
 
 permissions:
   contents: write
@@ -26,7 +26,7 @@ concurrency:
 
 jobs:
   simulation:
-    # Aucun runner payant ni traitement dans un d�p�t priv�.
+    # Aucun runner payant ni traitement dans un dépôt privé.
     if: github.event.repository.private == false
     runs-on: ubuntu-24.04
     timeout-minutes: 10
@@ -36,17 +36,17 @@ jobs:
       CYCLES_DIRECTORY: remote_cycles
       DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
     steps:
-      - name: Lire la derni�re version de la branche principale
+      - name: Lire la dernière version de la branche principale
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.event.repository.default_branch }}
           fetch-depth: 1
           persist-credentials: true
 
-      - name: V�rifier Python sans installer de d�pendances
+      - name: Vérifier Python sans installer de dépendances
         run: python3 -c 'import sys, sqlite3; assert sys.version_info >= (3, 10); print(sys.version); print("SQLite", sqlite3.sqlite_version)'
 
-      - name: Ex�cuter un passage de simulation
+      - name: Exécuter un passage de simulation
         id: passage
         env:
           EVENT_NAME: ${{ github.event_name }}
@@ -55,12 +55,12 @@ jobs:
         run: |
           set -euo pipefail
           operation="${REQUESTED_OPERATION:-tick}"
-          # Initialiser les cycles ne r�initialise jamais la semaine d�j� commenc�e.
+          # Initialiser les cycles ne réinitialise jamais la semaine déjà commencée.
           if [[ "$operation" == cycles_init ]]; then operation=tick; fi
           if [[ "$EVENT_NAME" == schedule ]]; then
             operation=tick
             if [[ ! -f "$STATE_DIRECTORY/freeze.json" ]]; then
-              echo 'Pas de semaine initialis�e : aucune collecte ni transaction.'
+              echo 'Pas de semaine initialisée : aucune collecte ni transaction.'
               echo 'executed=false' >> "$GITHUB_OUTPUT"
               echo 'exit_code=0' >> "$GITHUB_OUTPUT"
               exit 0
@@ -72,15 +72,15 @@ jobs:
           python3 -m simlab.week "$operation" --directory "$STATE_DIRECTORY" || result=$?
           echo "first_exit_code=$result" >> "$GITHUB_OUTPUT"
           if [[ "$operation" == tick && "$result" == 3 ]]; then
-            echo 'Collecte d�grad�e enregistr�e : une seule nouvelle tentative dans 30 secondes.'
+            echo 'Collecte dégradée enregistrée : une seule nouvelle tentative dans 30 secondes.'
             sleep 30
             result=0
             python3 -m simlab.week tick --directory "$STATE_DIRECTORY" || result=$?
           fi
           echo "exit_code=$result" >> "$GITHUB_OUTPUT"
-          # La sauvegarde ci-dessous doit aussi conserver une erreur document�e.
+          # La sauvegarde ci-dessous doit aussi conserver une erreur documentée.
 
-      - name: Ex�cuter l'exp�rience active s�par�e
+      - name: Exécuter l'expérience active séparée
         id: active
         if: always() && steps.passage.outputs.executed == 'true'
         env:
@@ -95,7 +95,7 @@ jobs:
             *) echo 'executed=false' >> "$GITHUB_OUTPUT"; exit 0 ;;
           esac
           if [[ "$operation" != init && ! -f "$CYCLES_DIRECTORY/freeze.json" ]]; then
-            echo 'Exp�rience active non initialis�e : aucun achat.'
+            echo 'Expérience active non initialisée : aucun achat.'
             echo 'executed=false' >> "$GITHUB_OUTPUT"
             exit 0
           fi
@@ -108,14 +108,14 @@ jobs:
           fi
           echo "first_exit_code=$result" >> "$GITHUB_OUTPUT"
           if [[ "$operation" == tick && "$result" == 3 ]]; then
-            echo 'Collecte active d�grad�e enregistr�e : une seule nouvelle tentative dans 30 secondes.'
+            echo 'Collecte active dégradée enregistrée : une seule nouvelle tentative dans 30 secondes.'
             sleep 30
             result=0
             python3 -m simlab.cycles tick --directory "$CYCLES_DIRECTORY" || result=$?
           fi
           echo "exit_code=$result" >> "$GITHUB_OUTPUT"
 
-      - name: Lire le statut et les r�sultats publics
+      - name: Lire le statut et les résultats publics
         id: state
         if: always() && steps.passage.outputs.executed == 'true'
         shell: bash
@@ -140,13 +140,13 @@ jobs:
           with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
               output.write('terminal=' + str(terminal).lower() + '\n')
           with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as summary:
-              summary.write('# SIMULATION � AUCUN ARGENT R�EL\n\n')
+              summary.write('# SIMULATION — AUCUN ARGENT RÉEL\n\n')
               summary.write('```json\n' + json.dumps(status, ensure_ascii=False, indent=2) + '\n```\n')
               if active:
-                  summary.write('\n## Exp�rience active s�par�e\n\n```json\n' + json.dumps(active, ensure_ascii=False, indent=2) + '\n```\n')
+                  summary.write('\n## Expérience active séparée\n\n```json\n' + json.dumps(active, ensure_ascii=False, indent=2) + '\n```\n')
           PY
 
-      - name: V�rifier les trois portefeuilles et expliquer les d�cisions
+      - name: Vérifier les trois portefeuilles et expliquer les décisions
         id: monitoring
         if: always() && steps.passage.outputs.executed == 'true'
         shell: bash
@@ -160,7 +160,7 @@ jobs:
           fi
           exit "$result"
 
-      - name: V�rifier les achats et comptes de l'exp�rience active
+      - name: Vérifier les achats et comptes de l'expérience active
         id: active_monitoring
         if: always() && steps.active.outputs.executed == 'true'
         shell: bash
@@ -174,7 +174,7 @@ jobs:
           fi
           exit "$result"
 
-      - name: Conserver l'�tat avant le prochain passage
+      - name: Conserver l'état avant le prochain passage
         id: persist
         if: always() && steps.passage.outputs.executed == 'true'
         shell: bash
@@ -185,15 +185,15 @@ jobs:
             if [[ -d "$directory" ]]; then directories+=("$directory"); fi
           done
           if [[ ${#directories[@]} == 0 ]]; then exit 0; fi
-          # Ne jamais ajouter le reste du d�p�t, ni effectuer un force-push/rebase.
+          # Ne jamais ajouter le reste du dépôt, ni effectuer un force-push/rebase.
           git add -- "${directories[@]}"
           if git diff --cached --quiet -- "${directories[@]}"; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Simulations : conserver les passages et leurs observations s�par�es'
+          git commit -m 'Simulations : conserver les passages et leurs observations séparées'
           git push origin "HEAD:$DEFAULT_BRANCH"
 
-      - name: Arr�ter la planification � la fin ou si la sauvegarde �choue
+      - name: Arrêter la planification à la fin ou si la sauvegarde échoue
         if: always() && (steps.state.outputs.terminal == 'true' || steps.persist.outcome == 'failure')
         env:
           GH_TOKEN: ${{ github.token }}
@@ -202,10 +202,10 @@ jobs:
         run: |
           set -euo pipefail
           gh api --method PUT "repos/$REPOSITORY/actions/workflows/simulation-week.yml/disable"
-          echo 'Planification d�sactiv�e. Les traces restent dans le d�p�t.'
+          echo 'Planification désactivée. Les traces restent dans le dépôt.'
 
       - name: Signaler une erreur de collecte ou de simulation
         if: always() && ((steps.passage.outputs.exit_code != '' && steps.passage.outputs.exit_code != '0') || (steps.active.outputs.exit_code != '' && steps.active.outputs.exit_code != '0'))
         run: |
-          echo 'Le passage a signal� une erreur ; examiner les observations et le statut conserv�s.' >&2
+          echo 'Le passage a signalé une erreur ; examiner les observations et le statut conservés.' >&2
           exit 1
