@@ -7,7 +7,7 @@
       "halted": false,
       "initial_cash_eur": "100.00",
       "last_observed_equity_eur": "100.00000000",
-      "last_quote_at": "2026-12-10T09:00:27.625000+00:00",
+      "last_quote_at": "2026-12-11T02:32:49.308000+00:00",
       "max_drawdown_daily_fraction": "0",
       "net_pnl_marked_eur": "0E-8",
       "position_quantity": "0",
@@ -21,7 +21,7 @@
       "halted": false,
       "initial_cash_eur": "100.00",
       "last_observed_equity_eur": "100.00000000",
-      "last_quote_at": "2026-12-10T09:00:28.944000+00:00",
+      "last_quote_at": "2026-12-11T02:32:49.316000+00:00",
       "max_drawdown_daily_fraction": "0",
       "net_pnl_marked_eur": "0E-8",
       "position_quantity": "0",
@@ -35,7 +35,7 @@
       "halted": false,
       "initial_cash_eur": "100.00",
       "last_observed_equity_eur": "100.00000000",
-      "last_quote_at": "2026-12-10T09:00:35.684000+00:00",
+      "last_quote_at": "2026-12-11T02:32:28.168000+00:00",
       "max_drawdown_daily_fraction": "0",
       "net_pnl_marked_eur": "0E-8",
       "position_quantity": "0",
@@ -68,9 +68,32 @@
       "reason": "absence_observations",
       "seconds": 45121.133528,
       "symbol": "SOLEUR"
+    },
+    {
+      "at": "2026-12-11T02:32:58.921163+00:00",
+      "reason": "interruption_ordonnanceur",
+      "seconds": 63146.416666
+    },
+    {
+      "at": "2026-12-11T02:32:58.921163+00:00",
+      "reason": "absence_observations",
+      "seconds": 63147.052351,
+      "symbol": "BTCEUR"
+    },
+    {
+      "at": "2026-12-11T02:32:58.921163+00:00",
+      "reason": "absence_observations",
+      "seconds": 63147.882255,
+      "symbol": "ETHEUR"
+    },
+    {
+      "at": "2026-12-11T02:32:58.921163+00:00",
+      "reason": "absence_observations",
+      "seconds": 63148.454274,
+      "symbol": "SOLEUR"
     }
   ],
-  "last_tick_at": "2026-12-10T09:00:32.504497+00:00",
+  "last_tick_at": "2026-12-11T02:32:58.921163+00:00",
   "last_tick_errors": 0,
   "notice": "SIMULATION — AUCUN ARGENT RÉEL",
   "quality_incomplete": true,

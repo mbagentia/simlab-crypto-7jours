@@ -6,10 +6,10 @@
       "closed_trades": 0,
       "fees": "0",
       "halted": false,
-      "last_price": "43958.51000000",
-      "last_quote_at": "2026-12-10T09:00:27.625000+00:00",
-      "last_signal_bar": "2026-12-09T00:00:00+00:00",
-      "last_success_at": "2026-12-10T09:00:33.926183+00:00",
+      "last_price": "43553.56000000",
+      "last_quote_at": "2026-12-11T02:32:49.308000+00:00",
+      "last_signal_bar": "2026-12-10T00:00:00+00:00",
+      "last_success_at": "2026-12-11T02:33:00.978534+00:00",
       "max_dd": "0",
       "peak": "100.00",
       "position": null
@@ -20,10 +20,10 @@
       "closed_trades": 0,
       "fees": "0",
       "halted": false,
-      "last_price": "1341.22000000",
-      "last_quote_at": "2026-12-10T09:00:28.944000+00:00",
-      "last_signal_bar": "2026-12-09T00:00:00+00:00",
-      "last_success_at": "2026-12-10T09:00:35.467478+00:00",
+      "last_price": "1348.77000000",
+      "last_quote_at": "2026-12-11T02:32:49.316000+00:00",
+      "last_signal_bar": "2026-12-10T00:00:00+00:00",
+      "last_success_at": "2026-12-11T02:33:03.349733+00:00",
       "max_dd": "0",
       "peak": "100.00",
       "position": null
@@ -34,10 +34,10 @@
       "closed_trades": 0,
       "fees": "0",
       "halted": false,
-      "last_price": "55.00000000",
-      "last_quote_at": "2026-12-10T09:00:35.684000+00:00",
-      "last_signal_bar": "2026-12-09T00:00:00+00:00",
-      "last_success_at": "2026-12-10T09:00:36.875910+00:00",
+      "last_price": "53.86000000",
+      "last_quote_at": "2026-12-11T02:32:28.168000+00:00",
+      "last_signal_bar": "2026-12-10T00:00:00+00:00",
+      "last_success_at": "2026-12-11T02:33:05.330184+00:00",
       "max_dd": "0",
       "peak": "100.00",
       "position": null
@@ -66,9 +66,32 @@
       "reason": "absence_observations",
       "seconds": 45121.133528,
       "symbol": "SOLEUR"
+    },
+    {
+      "at": "2026-12-11T02:32:58.921163+00:00",
+      "reason": "interruption_ordonnanceur",
+      "seconds": 63146.416666
+    },
+    {
+      "at": "2026-12-11T02:32:58.921163+00:00",
+      "reason": "absence_observations",
+      "seconds": 63147.052351,
+      "symbol": "BTCEUR"
+    },
+    {
+      "at": "2026-12-11T02:32:58.921163+00:00",
+      "reason": "absence_observations",
+      "seconds": 63147.882255,
+      "symbol": "ETHEUR"
+    },
+    {
+      "at": "2026-12-11T02:32:58.921163+00:00",
+      "reason": "absence_observations",
+      "seconds": 63148.454274,
+      "symbol": "SOLEUR"
     }
   ],
-  "last_tick_at": "2026-12-10T09:00:32.504497+00:00",
+  "last_tick_at": "2026-12-11T02:32:58.921163+00:00",
   "last_tick_errors": 0,
   "quality_incomplete": true,
   "status": "running"
