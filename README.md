@@ -2,8 +2,8 @@
 
 **SIMULATION — AUCUN ARGENT RÉEL**
 
-Trois portefeuilles indépendants : Bitcoin/EUR, Ethereum/EUR et Solana/EUR,
-chacun avec 100,00 EUR fictifs. Python standard et SQLite, sans Codex,
+Deux expériences séparées suivent Bitcoin/EUR, Ethereum/EUR et Solana/EUR,
+avec 100,00 EUR fictifs par actif dans chaque expérience. Python standard et SQLite, sans Codex,
 modèle d'IA, clé de trading, connexion de portefeuille ou envoi d'ordre.
 
 Cette version prospective observe les prix au moment des passages ; elle
@@ -11,7 +11,26 @@ ne remplit aucune transaction à une ouverture passée. Les hypothèses,
 limites de risque et conditions de fraîcheur sont dans la
 [fiche figée](docs/SEMAINE_PROTOCOLE_v1.md).
 
-## État du suivi au 11 décembre 2026
+## Expérience active par cycles, démarrée le 11 décembre
+
+Trois premiers achats fictifs ont été enregistrés et sauvegardés le 11 décembre
+à 15:48 Paris : un achat de Bitcoin, un d'Ethereum et un de Solana, chacun
+avec 0,02 EUR de frais. [Exécution vérifiée](https://github.com/mbagentia/simlab-crypto-7jours/actions/runs/48806351654).
+
+Les [règles des cycles](docs/CYCLES_PROTOCOLE_v1.md) prévoient une entrée toutes
+les six heures et une sortie après quatre heures ou sur stop observé, avec les
+mêmes frais et limites de risque pour les trois actifs. Cette expérience possède
+ses propres 100 EUR par actif, son gel et son historique dans `remote_cycles`.
+Sa fin reste le 16 décembre à 21:27:48 Paris. La semaine initiale continue
+séparément dans `remote_state`.
+
+Consulter le **[rapport actif](remote_cycles/report.md)**, les
+[transactions détaillées](remote_cycles/transactions.json) et le
+[diagnostic des achats et comptes](remote_cycles/monitoring.md).
+Les passages externes traitent les deux expériences et sauvegardent leurs états.
+Les gains latents, frais et slippage sont distingués ; aucun ordre réel n'est envoyé.
+
+## État du suivi initial au 11 décembre 2026
 
 Le déclencheur externe gratuit cron-job.org est **activé et vérifié**. Les deux
 passages programmés du 11 décembre à 15:07 et 15:22 Paris ont réussi, avec
@@ -39,7 +58,8 @@ GitHub `ubuntu-24.04`. Le workflow refuse les dépôts privés. Le code,
 les observations et les résultats enregistrés seront publics.
 
 L'expérience est déjà initialisée du 9 au 16 décembre 2026 à 21:27:48 Paris.
-Utiliser **tick** pour reprendre et **status** pour consulter ; conserver les
+Les deux expériences sont maintenant initialisées. Utiliser **tick** pour reprendre
+et **status** pour consulter ; conserver les
 portefeuilles et leur échéance. Le [guide initial](docs/GITHUB_SEMAINE.md) reste
 disponible comme référence. Le déclencheur externe utilise un jeton limité au
 seul dépôt, Actions en lecture/écriture et métadonnées en lecture, expirant le
