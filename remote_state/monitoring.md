@@ -1,24 +1,24 @@
 # SIMULATION — AUCUN ARGENT RÉEL
 
 Contrôle du suivi : **ok**.
-Inspection UTC : 2026-12-11T23:07:35.435636+00:00. Dernier passage : 2026-12-11T23:07:24.051246+00:00.
+Inspection UTC : 2026-12-11T23:22:33.056285+00:00. Dernier passage : 2026-12-11T23:22:20.336895+00:00.
 
 Historique incomplet : **True**. Interruptions globales enregistrées : 3.
 
 | Actif | Portefeuille | Gain/perte net | Frais | Achats | Ventes | Variation du prix observé |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Bitcoin | 100.00 € | +0.00 € (+0.00 %) | 0.00 € | 0 | 0 | -4.95 % |
-| Ethereum | 100.00 € | +0.00 € (+0.00 %) | 0.00 € | 0 | 0 | -1.82 % |
-| Solana | 100.00 € | +0.00 € (+0.00 %) | 0.00 € | 0 | 0 | -5.77 % |
+| Bitcoin | 100.00 € | +0.00 € (+0.00 %) | 0.00 € | 0 | 0 | -4.70 % |
+| Ethereum | 100.00 € | +0.00 € (+0.00 %) | 0.00 € | 0 | 0 | -1.65 % |
+| Solana | 100.00 € | +0.00 € (+0.00 %) | 0.00 € | 0 | 0 | -5.56 % |
 
 Les frais sont déjà inclus dans le résultat net. La variation du prix est distincte du portefeuille.
 Les ventes comptées sont les allers-retours clôturés ; opérations = achats + ventes.
 
-- **Bitcoin** : dernier prix 43353.40000000 EUR au 2026-12-11T23:07:15.969000+00:00, dernière collecte réussie 2026-12-11T23:07:25.903016+00:00. La dernière clôture conservée ne présente pas de croisement haussier exploitable.
+- **Bitcoin** : dernier prix 43465.93000000 EUR au 2026-12-11T23:22:10.671000+00:00, dernière collecte réussie 2026-12-11T23:22:22.510458+00:00. La dernière clôture conservée ne présente pas de croisement haussier exploitable.
   Clôture examinée : 2026-12-11T00:00:00+00:00 ; SMA20 = 50498.79650000 ; SMA50 = 59999.41040000 ; croisement : aucun.
-- **Ethereum** : dernier prix 1338.25000000 EUR au 2026-12-11T23:06:44.964000+00:00, dernière collecte réussie 2026-12-11T23:07:27.714052+00:00. La dernière clôture conservée ne présente pas de croisement haussier exploitable.
+- **Ethereum** : dernier prix 1340.54000000 EUR au 2026-12-11T23:22:05.564000+00:00, dernière collecte réussie 2026-12-11T23:22:24.522090+00:00. La dernière clôture conservée ne présente pas de croisement haussier exploitable.
   Clôture examinée : 2026-12-11T00:00:00+00:00 ; SMA20 = 1456.30450000 ; SMA50 = 1727.91180000 ; croisement : aucun.
-- **Solana** : dernier prix 52.89000000 EUR au 2026-12-11T23:06:48.139000+00:00, dernière collecte réussie 2026-12-11T23:07:29.560828+00:00. La dernière clôture conservée ne présente pas de croisement haussier exploitable.
+- **Solana** : dernier prix 53.01000000 EUR au 2026-12-11T23:22:00.480000+00:00, dernière collecte réussie 2026-12-11T23:22:26.653764+00:00. La dernière clôture conservée ne présente pas de croisement haussier exploitable.
   Clôture examinée : 2026-12-11T00:00:00+00:00 ; SMA20 = 61.32750000 ; SMA50 = 72.03740000 ; croisement : aucun.
 
 Cohérence de la comptabilité et des exports : vérifiée.
