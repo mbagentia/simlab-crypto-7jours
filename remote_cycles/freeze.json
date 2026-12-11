@@ -1,0 +1,59 @@
+{
+  "config": {
+    "additional_deposits": false,
+    "base_currency": "EUR",
+    "constraints_verified": false,
+    "cost_scenario": "hypothese_reference",
+    "cycle_seconds": 21600,
+    "derivatives": false,
+    "ends_at": "2026-12-16T20:27:48.892379+00:00",
+    "entry_window_seconds": 1800,
+    "fee_rate": "0.001",
+    "final_window_seconds": 1800,
+    "fixed_fee": "0.00",
+    "halt_drawdown_fraction": "0.10",
+    "holding_seconds": 14400,
+    "initial_cash": "100.00",
+    "leverage": false,
+    "long_only": true,
+    "max_estimated_loss_at_stop_equity_fraction": "0.01",
+    "max_open_positions": 1,
+    "max_operational_gap_seconds": 3600,
+    "max_position_equity_fraction": "0.25",
+    "min_notional": "5.00",
+    "min_quantity": "0.00000001",
+    "mode": "paper_observed_cycles",
+    "paid_services_allowed": false,
+    "price_tick": "0.01",
+    "quantity_step": "0.00000001",
+    "quote_max_age_seconds": 120,
+    "simulation_only": true,
+    "slippage_fraction": "0.0005",
+    "source": "https://data-api.binance.vision",
+    "stop_fraction": "0.05",
+    "strategy_version": "cycles_6h_hold4h_stop5_prospectif_v1",
+    "symbols": [
+      "BTCEUR",
+      "ETHEUR",
+      "SOLEUR"
+    ]
+  },
+  "ends_at": "2026-12-16T20:27:48.892379+00:00",
+  "experiment_id": "cycles_83dbc0cda241d67e60ceca88a695560ae915ade33887c60070fc877280881f25",
+  "notice": "SIMULATION — AUCUN ARGENT RÉEL",
+  "source_hashes": {
+    "configs/cycles_v1.json": "530ae35ec9ea8b747090d292796e3212e981534565af3a44f0ea90be5b20d039",
+    "docs/CYCLES_PROTOCOLE_v1.md": "27ad0a7d08100a15bb76b25466a057a6f499b97479c8b925d772f928890495f7",
+    "simlab/__init__.py": "d5b629d502f341ecea880d79f0511bd8c89cca2d5a473f67cb77d71b2d47f155",
+    "simlab/cycles.py": "b513da12aace4c472bd9268161dc499a218af55b47788ef1205f6ec5b65692eb",
+    "simlab/domain.py": "3c344a1a8ac7249171dd08c44752b7ff91ffe007dbaa87fa96f944b7d2ddfe5a",
+    "simlab/engine.py": "0d70ecbce219aa65323be7d72379ceb8e62a6726d8b9b64b91716882495133dc",
+    "simlab/week.py": "d3cb53c43533dd577efbedd6273ce8a592bf4bada6e73ecaae93fc3b92b618b5"
+  },
+  "started_at": "2026-12-11T14:48:41.653765+00:00",
+  "symbols": [
+    "BTCEUR",
+    "ETHEUR",
+    "SOLEUR"
+  ]
+}
