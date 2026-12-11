@@ -1,0 +1,34 @@
+{
+  "notice": "SIMULATION — AUCUN ARGENT RÉEL",
+  "tests_passed": 62,
+  "files": {
+    "configs/cycles_v1.json": {
+      "sha256": "530ae35ec9ea8b747090d292796e3212e981534565af3a44f0ea90be5b20d039",
+      "bytes": 1100
+    },
+    "docs/CYCLES_PROTOCOLE_v1.md": {
+      "sha256": "27ad0a7d08100a15bb76b25466a057a6f499b97479c8b925d772f928890495f7",
+      "bytes": 7577
+    },
+    "simlab/cycles.py": {
+      "sha256": "b513da12aace4c472bd9268161dc499a218af55b47788ef1205f6ec5b65692eb",
+      "bytes": 23216
+    },
+    "scripts/inspect_cycles.py": {
+      "sha256": "f61beff03dc9aa8fbe7cc8339e476b2ba859ee1f6e6f753f79606d596c278b1a",
+      "bytes": 20920
+    },
+    "tests/test_cycles.py": {
+      "sha256": "3378f99768e209a7c99cb9b45a355a09e4d66645af3d6daec0751507c2dddd08",
+      "bytes": 20244
+    },
+    "tests/test_inspect_cycles.py": {
+      "sha256": "6a3893fee7c88631dd4c48b4e123064c032388b38bdbbc9995dd3ec14accd19d",
+      "bytes": 10877
+    },
+    ".github/workflows/simulation-week.yml": {
+      "sha256": "a42b7515c02db596355aefa132bad5fe7e1f9a97bcfa006f4da3a7ac48015896",
+      "bytes": 9634
+    }
+  }
+}
