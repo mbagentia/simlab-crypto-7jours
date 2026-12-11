@@ -1,0 +1,104 @@
+{
+  "notice": "SIMULATION — AUCUN ARGENT RÉEL",
+  "repository": "mbagentia/simlab-crypto-7jours",
+  "service": "cron-job.org",
+  "job_id": 9058274,
+  "job_history_url": "https://console.cron-job.org/jobs/9058274/history",
+  "enabled": true,
+  "activation_observed_at": "2026-12-11T14:03:29+00:00",
+  "schedule": "7,22,37,52 * * * *",
+  "timezone": "Europe/Paris",
+  "schedule_expires_at": "2026-12-16T22:00:00+01:00",
+  "credential_scope": {
+    "repository": "mbagentia/simlab-crypto-7jours",
+    "permissions": {
+      "Actions": "read and write",
+      "Metadata": "read-only"
+    },
+    "expires_on": "2026-12-17",
+    "storage": "Private Authorization header in cron-job.org; no credential retained in this evidence"
+  },
+  "manual_test_performed": false,
+  "two_scheduled_runs_verified": true,
+  "verified_at": "2026-12-11T14:23:07+00:00",
+  "scheduled_interval_seconds": 900,
+  "displayed_actual_interval_seconds": 902,
+  "tick_interval_seconds": 903.520829,
+  "frozen_manifest_unchanged": true,
+  "experiment_preserved": true,
+  "historical_gaps_unchanged": true,
+  "scheduled_runs": [
+    {
+      "cron_history_entry": "9058274-11-11-1",
+      "scheduled_at": "2026-12-11T15:07:00+01:00",
+      "executed_at_displayed": "2026-12-11T15:07:11+01:00",
+      "jitter_seconds": 11.3,
+      "http_status": 204,
+      "duration_seconds": 2.28,
+      "github_run_id": 48798933135,
+      "github_job_id": 150031422932,
+      "github_run_url": "https://github.com/mbagentia/simlab-crypto-7jours/actions/runs/48798933135",
+      "created_at": "2026-12-11T14:07:13Z",
+      "tick_at": "2026-12-11T14:07:19.521096+00:00",
+      "conclusion": "success",
+      "monitoring_health": "ok",
+      "observation_count": {
+        "BTCEUR": 8,
+        "ETHEUR": 8,
+        "SOLEUR": 8
+      },
+      "validated_observation_count": {
+        "BTCEUR": 8,
+        "ETHEUR": 7,
+        "SOLEUR": 8
+      },
+      "state_commit": "64636daeabef207b9e9ddb2640c632c28e89ca3a"
+    },
+    {
+      "cron_history_entry": "9058274-11-11-2",
+      "scheduled_at": "2026-12-11T15:22:00+01:00",
+      "executed_at_displayed": "2026-12-11T15:22:13+01:00",
+      "jitter_seconds": 13.32,
+      "http_status": 204,
+      "duration_seconds": 2.41,
+      "github_run_id": 48801602524,
+      "github_job_id": 150040801384,
+      "github_run_url": "https://github.com/mbagentia/simlab-crypto-7jours/actions/runs/48801602524",
+      "created_at": "2026-12-11T14:22:15Z",
+      "tick_at": "2026-12-11T14:22:23.041925+00:00",
+      "conclusion": "success",
+      "monitoring_health": "ok",
+      "observation_count": {
+        "BTCEUR": 9,
+        "ETHEUR": 9,
+        "SOLEUR": 9
+      },
+      "validated_observation_count": {
+        "BTCEUR": 9,
+        "ETHEUR": 8,
+        "SOLEUR": 9
+      },
+      "state_commit": "5b7f07be4127896dd47dd5eeff1ad8d15dce7769"
+    }
+  ],
+  "internal_github_schedule_removed": true,
+  "schedule_removal_commit": "58b71261fddf99f461438b2673eb3925a66b71f4",
+  "baseline": {
+    "last_tick_at": "2026-12-11T13:48:44.389452+00:00",
+    "freeze_blob_sha": "c39f284eee5bd18c84e970bd4cf9501609d6b09a",
+    "experiment_id": "week_2b3c20b41b2fe5747b7821a2fa4837970612a5a5bc3affe4e2641de6282c0134",
+    "started_at": "2026-12-09T20:27:48.892379+00:00",
+    "ends_at": "2026-12-16T20:27:48.892379+00:00",
+    "quality_incomplete": true,
+    "observations": {
+      "BTCEUR": 7,
+      "ETHEUR": 7,
+      "SOLEUR": 7
+    },
+    "validated_observations": {
+      "BTCEUR": 7,
+      "ETHEUR": 6,
+      "SOLEUR": 7
+    }
+  }
+}
