@@ -67,6 +67,13 @@ jobs:
           echo 'executed=true' >> "$GITHUB_OUTPUT"
           result=0
           python3 -m simlab.week "$operation" --directory "$STATE_DIRECTORY" || result=$?
+          echo "first_exit_code=$result" >> "$GITHUB_OUTPUT"
+          if [[ "$operation" == tick && "$result" == 3 ]]; then
+            echo 'Collecte dégradée enregistrée : une seule nouvelle tentative dans 30 secondes.'
+            sleep 30
+            result=0
+            python3 -m simlab.week tick --directory "$STATE_DIRECTORY" || result=$?
+          fi
           echo "exit_code=$result" >> "$GITHUB_OUTPUT"
           # La sauvegarde ci-dessous doit aussi conserver une erreur documentée.
 
@@ -92,6 +99,20 @@ jobs:
               summary.write('# SIMULATION — AUCUN ARGENT RÉEL\n\n')
               summary.write('```json\n' + json.dumps(status, ensure_ascii=False, indent=2) + '\n```\n')
           PY
+
+      - name: Vérifier les trois portefeuilles et expliquer les décisions
+        id: monitoring
+        if: always() && steps.passage.outputs.executed == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ ! -f "$STATE_DIRECTORY/week.sqlite" ]]; then exit 0; fi
+          result=0
+          python3 scripts/inspect_week.py --directory "$STATE_DIRECTORY" --write-monitoring --fail-on-unhealthy > "$RUNNER_TEMP/week-monitoring.json" || result=$?
+          if [[ -f "$STATE_DIRECTORY/monitoring.md" ]]; then
+            cat "$STATE_DIRECTORY/monitoring.md" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          exit "$result"
 
       - name: Conserver l'état avant le prochain passage
         id: persist
