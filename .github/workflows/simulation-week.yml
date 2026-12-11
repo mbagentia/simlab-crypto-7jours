@@ -12,9 +12,8 @@ on:
           - init
           - tick
           - status
-  schedule:
-    # UTC, hors début d'heure ; GitHub peut retarder ou supprimer un passage.
-    - cron: '7,22,37,52 * * * *'
+  # Déclenchements externes cron-job.org aux minutes 7, 22, 37 et 52.
+  # Le calendrier interne GitHub est retiré après validation du premier passage externe.
 
 permissions:
   contents: write
