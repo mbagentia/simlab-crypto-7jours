@@ -325,6 +325,42 @@
       "slot_start": "2026-12-12T08:48:41.653765+00:00",
       "stop": "1288.79",
       "symbol": "ETHEUR"
+    },
+    {
+      "equity_before": "100.6362870130",
+      "estimated_loss_eur": "1.0063603702",
+      "fee": "0.02",
+      "kind": "achat_simule",
+      "notice": "SIMULATION — AUCUN ARGENT RÉEL",
+      "observed_at": "2026-12-12T09:07:30.089179+00:00",
+      "price": "44222.54",
+      "quantity": "0.00043293",
+      "quote_at": "2026-12-12T09:07:29.963000+00:00",
+      "reason": "creneau_programme",
+      "reference_price": "44200.43000000",
+      "slippage_eur": "0.0095720823000000",
+      "slot_index": 3,
+      "slot_start": "2026-12-12T08:48:41.653765+00:00",
+      "stop": "42011.41",
+      "symbol": "BTCEUR"
+    },
+    {
+      "equity_before": "100.6532277923",
+      "estimated_loss_eur": "1.0065322528",
+      "fee": "0.02",
+      "kind": "achat_simule",
+      "notice": "SIMULATION — AUCUN ARGENT RÉEL",
+      "observed_at": "2026-12-12T09:07:32.558497+00:00",
+      "price": "53.69",
+      "quantity": "0.35534274",
+      "quote_at": "2026-12-12T09:06:28.550000+00:00",
+      "reason": "creneau_programme",
+      "reference_price": "53.66000000",
+      "slippage_eur": "0.0106602822000000",
+      "slot_index": 3,
+      "slot_start": "2026-12-12T08:48:41.653765+00:00",
+      "stop": "51.00",
+      "symbol": "SOLEUR"
     }
   ]
 }

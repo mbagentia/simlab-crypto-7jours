@@ -1,34 +1,34 @@
 # SIMULATION — AUCUN ARGENT RÉEL
 
-Contrôle des cycles : **degraded**.
-Inspection UTC : 2026-12-12T08:53:41.835910+00:00. Dernier passage : 2026-12-12T08:53:37.354312+00:00.
+Contrôle des cycles : **ok**.
+Inspection UTC : 2026-12-12T09:07:32.856072+00:00. Dernier passage : 2026-12-12T09:07:28.850521+00:00.
 Fin : 2026-12-16T20:27:48.892379+00:00. Historique incomplet : **True**.
 
 | Actif | Portefeuille | Gain/perte net | Réalisé | Latent | Frais | Slippage et arrondis | Achats | Ventes | Cycles clôturés |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Bitcoin | 100.64 € | +0.6363 € | +0.6363 € | +0.0000 € | 0.12 € | 0.0576 € | 3 | 3 | 3 |
-| Ethereum | 100.49 € | +0.4943 € | +0.5239 € | -0.0296 € | 0.14 € | 0.0675 € | 4 | 3 | 3 |
-| Solana | 100.65 € | +0.6532 € | +0.6532 € | +0.0000 € | 0.12 € | 0.0651 € | 3 | 3 | 3 |
+| Bitcoin | 100.61 € | +0.6067 € | +0.6363 € | -0.0296 € | 0.14 € | 0.0672 € | 4 | 3 | 3 |
+| Ethereum | 100.56 € | +0.5560 € | +0.5239 € | +0.0321 € | 0.14 € | 0.0675 € | 4 | 3 | 3 |
+| Solana | 100.62 € | +0.6226 € | +0.6532 € | -0.0307 € | 0.14 € | 0.0758 € | 4 | 3 | 3 |
 
 Les coûts sont déjà inclus dans le gain/perte net. Opérations = achats + ventes.
 
-- **Bitcoin** : 100.6362870130 EUR en liquidités ; quantité détenue 0. Dernier prix 44063.81000000 EUR au 2026-12-12T08:36:00.769000+00:00.
-  Le journal du dernier passage indique : decision_bloquee Prochain créneau : 2026-12-12T08:48:41.653765+00:00.
-  Dernier achat : 2026-12-12T02:52:28.027687+00:00, quantité 0.00043522, prix simulé 43983.78 EUR, frais 0.02 EUR.
+- **Bitcoin** : 81.4710227708 EUR en liquidités ; quantité détenue 0.00043293. Dernier prix 44200.43000000 EUR au 2026-12-12T09:07:29.963000+00:00.
+  Une opération fictive est enregistrée au dernier passage. Prochain créneau : 2026-12-12T14:48:41.653765+00:00.
+  Dernier achat : 2026-12-12T09:07:30.089179+00:00, quantité 0.00043293, prix simulé 44222.54 EUR, frais 0.02 EUR.
   Dernière vente : 2026-12-12T07:07:29.203214+00:00, quantité 0.00043522, prix simulé 44104.91 EUR, frais 0.02 EUR.
-- **Ethereum** : 81.3847397117 EUR en liquidités ; quantité détenue 0.01409313. Dernier prix 1355.95000000 EUR au 2026-12-12T08:51:29.540000+00:00.
-  Le journal du dernier passage indique : decision_bloquee Prochain créneau : 2026-12-12T14:48:41.653765+00:00.
+- **Ethereum** : 81.3847397117 EUR en liquidités ; quantité détenue 0.01409313. Dernier prix 1360.33000000 EUR au 2026-12-12T09:07:29.930000+00:00.
+  Position détenue : contrôle du stop et de la durée à chaque passage. Prochain créneau : 2026-12-12T14:48:41.653765+00:00.
   Dernier achat : 2026-12-12T08:53:05.897460+00:00, quantité 0.01409313, prix simulé 1356.63 EUR, frais 0.02 EUR.
   Dernière vente : 2026-12-12T07:07:31.028531+00:00, quantité 0.01416038, prix simulé 1355.08 EUR, frais 0.02 EUR.
-- **Solana** : 100.6532277923 EUR en liquidités ; quantité détenue 0. Dernier prix 53.52000000 EUR au 2026-12-12T08:37:27.843000+00:00.
-  Le journal du dernier passage indique : decision_bloquee Prochain créneau : 2026-12-12T08:48:41.653765+00:00.
-  Dernier achat : 2026-12-12T02:52:31.449470+00:00, quantité 0.35768589, prix simulé 53.34 EUR, frais 0.02 EUR.
+- **Solana** : 81.5548760817 EUR en liquidités ; quantité détenue 0.35534274. Dernier prix 53.66000000 EUR au 2026-12-12T09:06:28.550000+00:00.
+  Une opération fictive est enregistrée au dernier passage. Prochain créneau : 2026-12-12T14:48:41.653765+00:00.
+  Dernier achat : 2026-12-12T09:07:32.558497+00:00, quantité 0.35534274, prix simulé 53.69 EUR, frais 0.02 EUR.
   Dernière vente : 2026-12-12T07:07:32.865808+00:00, quantité 0.35768589, prix simulé 53.67 EUR, frais 0.02 EUR.
 
 Cohérence de la comptabilité et des exports : vérifiée.
 Cohérence locale SQLite/exports seulement ; un commit/push GitHub réussi doit être vérifié séparément.
 
-Anomalies actuelles : erreurs_au_dernier_passage
+Anomalies actuelles : aucune
 
 Les frais et le slippage sont déjà inclus dans le résultat net ; ne pas les déduire une seconde fois.
 Le résultat latent valorise la position au dernier prix public, sans frais hypothétiques de vente future.
