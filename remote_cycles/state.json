@@ -7,10 +7,10 @@
       "fees": "0.10",
       "halted": false,
       "last_entry_slot": 2,
-      "last_price": "44088.53000000",
-      "last_quote_at": "2026-12-12T05:22:27.125000+00:00",
+      "last_price": "44094.05000000",
+      "last_quote_at": "2026-12-12T05:38:28.336000+00:00",
       "last_seen_slot": 2,
-      "last_success_at": "2026-12-12T05:22:31.972349+00:00",
+      "last_success_at": "2026-12-12T05:38:35.566574+00:00",
       "max_dd": "0.001626743047272529695051565483",
       "peak": "100.7007142706000000",
       "position": {
@@ -33,10 +33,10 @@
       "fees": "0.10",
       "halted": false,
       "last_entry_slot": 2,
-      "last_price": "1352.45000000",
-      "last_quote_at": "2026-12-12T05:21:38.076000+00:00",
+      "last_price": "1353.87000000",
+      "last_quote_at": "2026-12-12T05:38:29.609000+00:00",
       "last_seen_slot": 2,
-      "last_success_at": "2026-12-12T05:22:33.810504+00:00",
+      "last_success_at": "2026-12-12T05:38:37.244616+00:00",
       "max_dd": "0.001373561792875400273575662875",
       "peak": "100.5608951196000000",
       "position": {
@@ -59,10 +59,10 @@
       "fees": "0.10",
       "halted": false,
       "last_entry_slot": 2,
-      "last_price": "53.76000000",
-      "last_quote_at": "2026-12-12T05:22:03.103000+00:00",
+      "last_price": "53.86000000",
+      "last_quote_at": "2026-12-12T05:38:37.998000+00:00",
       "last_seen_slot": 2,
-      "last_success_at": "2026-12-12T05:22:35.664093+00:00",
+      "last_success_at": "2026-12-12T05:38:38.930099+00:00",
       "max_dd": "0.002610540029449976049213284001",
       "peak": "100.7483418292000000",
       "position": {
@@ -84,9 +84,14 @@
       "at": "2026-12-12T03:37:28.555497+00:00",
       "reason": "Dernier prix trop ancien ou futur",
       "symbol": "ETHEUR"
+    },
+    {
+      "at": "2026-12-12T05:37:58.713739+00:00",
+      "reason": "Dernier prix trop ancien ou futur",
+      "symbol": "ETHEUR"
     }
   ],
-  "last_tick_at": "2026-12-12T05:22:30.131324+00:00",
+  "last_tick_at": "2026-12-12T05:38:33.859623+00:00",
   "last_tick_errors": 0,
   "quality_incomplete": true,
   "status": "running"

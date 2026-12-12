@@ -4,3 +4,5 @@
 {"kind": "decision_bloquee", "notice": "SIMULATION — AUCUN ARGENT RÉEL", "observed_at": "2026-12-11T13:45:05.820835+00:00", "reason": "Dernier prix trop ancien ou futur", "symbol": "ETHEUR"}
 {"kind": "decision_bloquee", "notice": "SIMULATION — AUCUN ARGENT RÉEL", "observed_at": "2026-12-12T03:52:26.672270+00:00", "reason": "Dernier prix trop ancien ou futur", "symbol": "BTCEUR"}
 {"kind": "decision_bloquee", "notice": "SIMULATION — AUCUN ARGENT RÉEL", "observed_at": "2026-12-12T03:52:26.672270+00:00", "reason": "Dernier prix trop ancien ou futur", "symbol": "ETHEUR"}
+{"kind": "decision_bloquee", "notice": "SIMULATION — AUCUN ARGENT RÉEL", "observed_at": "2026-12-12T05:37:18.034091+00:00", "reason": "Dernier prix trop ancien ou futur", "symbol": "ETHEUR"}
+{"kind": "decision_bloquee", "notice": "SIMULATION — AUCUN ARGENT RÉEL", "observed_at": "2026-12-12T05:37:53.574570+00:00", "reason": "Dernier prix trop ancien ou futur", "symbol": "ETHEUR"}
