@@ -259,6 +259,54 @@
       "slot_start": "2026-12-12T02:48:41.653765+00:00",
       "stop": "50.67",
       "symbol": "SOLEUR"
+    },
+    {
+      "entry_at": "2026-12-12T02:52:28.027687+00:00",
+      "fee": "0.02",
+      "kind": "vente_simulee",
+      "notice": "SIMULATION — AUCUN ARGENT RÉEL",
+      "observed_at": "2026-12-12T07:07:29.203214+00:00",
+      "pnl_eur": "0.0127181986",
+      "price": "44104.91",
+      "quantity": "0.00043522",
+      "quote_at": "2026-12-12T07:07:28.572000+00:00",
+      "reason": "duree_maximale",
+      "reference_price": "44126.98000000",
+      "slippage_eur": "0.0096053054000000",
+      "slot_index": 2,
+      "symbol": "BTCEUR"
+    },
+    {
+      "entry_at": "2026-12-12T02:52:29.740992+00:00",
+      "fee": "0.02",
+      "kind": "vente_simulee",
+      "notice": "SIMULATION — AUCUN ARGENT RÉEL",
+      "observed_at": "2026-12-12T07:07:31.028531+00:00",
+      "pnl_eur": "0.0350500140",
+      "price": "1355.08",
+      "quantity": "0.01416038",
+      "quote_at": "2026-12-12T07:07:09.756000+00:00",
+      "reason": "duree_maximale",
+      "reference_price": "1355.76000000",
+      "slippage_eur": "0.0096290584000000",
+      "slot_index": 2,
+      "symbol": "ETHEUR"
+    },
+    {
+      "entry_at": "2026-12-12T02:52:31.449470+00:00",
+      "fee": "0.02",
+      "kind": "vente_simulee",
+      "notice": "SIMULATION — AUCUN ARGENT RÉEL",
+      "observed_at": "2026-12-12T07:07:32.865808+00:00",
+      "pnl_eur": "0.0780363437",
+      "price": "53.67",
+      "quantity": "0.35768589",
+      "quote_at": "2026-12-12T07:07:19.019000+00:00",
+      "reason": "duree_maximale",
+      "reference_price": "53.70000000",
+      "slippage_eur": "0.0107305767000000",
+      "slot_index": 2,
+      "symbol": "SOLEUR"
     }
   ]
 }
