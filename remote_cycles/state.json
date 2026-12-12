@@ -7,10 +7,10 @@
       "fees": "0.14",
       "halted": false,
       "last_entry_slot": 3,
-      "last_price": "44152.58000000",
-      "last_quote_at": "2026-12-12T12:37:21.653000+00:00",
+      "last_price": "44286.74000000",
+      "last_quote_at": "2026-12-12T12:52:21.768000+00:00",
       "last_seen_slot": 3,
-      "last_success_at": "2026-12-12T12:37:30.596898+00:00",
+      "last_success_at": "2026-12-12T12:52:31.845129+00:00",
       "max_dd": "0.001626743047272529695051565483",
       "peak": "100.7007142706000000",
       "position": {
@@ -33,10 +33,10 @@
       "fees": "0.14",
       "halted": false,
       "last_entry_slot": 3,
-      "last_price": "1356.42000000",
-      "last_quote_at": "2026-12-12T12:37:17.194000+00:00",
+      "last_price": "1360.53000000",
+      "last_quote_at": "2026-12-12T12:52:30.807000+00:00",
       "last_seen_slot": 3,
-      "last_success_at": "2026-12-12T12:37:31.845746+00:00",
+      "last_success_at": "2026-12-12T12:52:33.080827+00:00",
       "max_dd": "0.001373561792875400273575662875",
       "peak": "100.5747722920000000",
       "position": {
@@ -59,10 +59,10 @@
       "fees": "0.14",
       "halted": false,
       "last_entry_slot": 3,
-      "last_price": "53.67000000",
-      "last_quote_at": "2026-12-12T12:36:58.513000+00:00",
+      "last_price": "53.73000000",
+      "last_quote_at": "2026-12-12T12:52:24.499000+00:00",
       "last_seen_slot": 3,
-      "last_success_at": "2026-12-12T12:37:33.087555+00:00",
+      "last_success_at": "2026-12-12T12:52:34.327619+00:00",
       "max_dd": "0.002610540029449976049213284001",
       "peak": "100.7483418292000000",
       "position": {
@@ -126,7 +126,7 @@
       "symbol": "SOLEUR"
     }
   ],
-  "last_tick_at": "2026-12-12T12:37:29.354300+00:00",
+  "last_tick_at": "2026-12-12T12:52:30.609150+00:00",
   "last_tick_errors": 0,
   "quality_incomplete": true,
   "status": "running"
