@@ -1,28 +1,28 @@
 # SIMULATION — AUCUN ARGENT RÉEL
 
 Contrôle des cycles : **ok**.
-Inspection UTC : 2026-12-12T14:37:29.436054+00:00. Dernier passage : 2026-12-12T14:37:24.710560+00:00.
+Inspection UTC : 2026-12-12T14:52:35.560989+00:00. Dernier passage : 2026-12-12T14:52:31.484167+00:00.
 Fin : 2026-12-16T20:27:48.892379+00:00. Historique incomplet : **True**.
 
 | Actif | Portefeuille | Gain/perte net | Réalisé | Latent | Frais | Slippage et arrondis | Achats | Ventes | Cycles clôturés |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Bitcoin | 100.65 € | +0.6531 € | +0.6531 € | +0.0000 € | 0.16 € | 0.0768 € | 4 | 4 | 4 |
-| Ethereum | 100.54 € | +0.5389 € | +0.5389 € | +0.0000 € | 0.16 € | 0.0772 € | 4 | 4 | 4 |
-| Solana | 100.66 € | +0.6594 € | +0.6594 € | +0.0000 € | 0.16 € | 0.0864 € | 4 | 4 | 4 |
+| Bitcoin | 100.62 € | +0.6236 € | +0.6531 € | -0.0296 € | 0.18 € | 0.0864 € | 5 | 4 | 4 |
+| Ethereum | 100.51 € | +0.5092 € | +0.5389 € | -0.0296 € | 0.18 € | 0.0869 € | 5 | 4 | 4 |
+| Solana | 100.63 € | +0.6288 € | +0.6594 € | -0.0306 € | 0.18 € | 0.0970 € | 5 | 4 | 4 |
 
 Les coûts sont déjà inclus dans le gain/perte net. Opérations = achats + ventes.
 
-- **Bitcoin** : 100.6531393806 EUR en liquidités ; quantité détenue 0. Dernier prix 44638.34000000 EUR au 2026-12-12T14:37:03.461000+00:00.
-  Portefeuille à plat ; prochain créneau indiqué : 2026-12-12T14:48:41.653765+00:00. Prochain créneau : 2026-12-12T14:48:41.653765+00:00.
-  Dernier achat : 2026-12-12T09:07:30.089179+00:00, quantité 0.00043293, prix simulé 44222.54 EUR, frais 0.02 EUR.
+- **Bitcoin** : 81.4848947230 EUR en liquidités ; quantité détenue 0.00042864. Dernier prix 44649.76000000 EUR au 2026-12-12T14:52:18.446000+00:00.
+  Une opération fictive est enregistrée au dernier passage. Prochain créneau : 2026-12-12T20:48:41.653765+00:00.
+  Dernier achat : 2026-12-12T14:52:32.739111+00:00, quantité 0.00042864, prix simulé 44672.09 EUR, frais 0.02 EUR.
   Dernière vente : 2026-12-12T13:22:32.709682+00:00, quantité 0.00043293, prix simulé 44353.86 EUR, frais 0.02 EUR.
-- **Ethereum** : 100.5388658706 EUR en liquidités ; quantité détenue 0. Dernier prix 1366.93000000 EUR au 2026-12-12T14:36:56.493000+00:00.
-  Portefeuille à plat ; prochain créneau indiqué : 2026-12-12T14:48:41.653765+00:00. Prochain créneau : 2026-12-12T14:48:41.653765+00:00.
-  Dernier achat : 2026-12-12T08:53:05.897460+00:00, quantité 0.01409313, prix simulé 1356.63 EUR, frais 0.02 EUR.
+- **Ethereum** : 81.3966293098 EUR en liquidités ; quantité détenue 0.01397089. Dernier prix 1368.03000000 EUR au 2026-12-12T14:52:18.351000+00:00.
+  Une opération fictive est enregistrée au dernier passage. Prochain créneau : 2026-12-12T20:48:41.653765+00:00.
+  Dernier achat : 2026-12-12T14:52:33.987963+00:00, quantité 0.01397089, prix simulé 1368.72 EUR, frais 0.02 EUR.
   Dernière vente : 2026-12-12T13:07:26.934284+00:00, quantité 0.01409313, prix simulé 1360.53 EUR, frais 0.02 EUR.
-- **Solana** : 100.6594223485 EUR en liquidités ; quantité détenue 0. Dernier prix 54.01000000 EUR au 2026-12-12T14:36:24.639000+00:00.
-  Portefeuille à plat ; prochain créneau indiqué : 2026-12-12T14:48:41.653765+00:00. Prochain créneau : 2026-12-12T14:48:41.653765+00:00.
-  Dernier achat : 2026-12-12T09:07:32.558497+00:00, quantité 0.35534274, prix simulé 53.69 EUR, frais 0.02 EUR.
+- **Solana** : 81.5791722602 EUR en liquidités ; quantité détenue 0.35277161. Dernier prix 54.00000000 EUR au 2026-12-12T14:52:24.405000+00:00.
+  Une opération fictive est enregistrée au dernier passage. Prochain créneau : 2026-12-12T20:48:41.653765+00:00.
+  Dernier achat : 2026-12-12T14:52:35.247161+00:00, quantité 0.35277161, prix simulé 54.03 EUR, frais 0.02 EUR.
   Dernière vente : 2026-12-12T13:22:36.371798+00:00, quantité 0.35534274, prix simulé 53.82 EUR, frais 0.02 EUR.
 
 Cohérence de la comptabilité et des exports : vérifiée.

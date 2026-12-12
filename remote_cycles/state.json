@@ -1,55 +1,82 @@
 {
   "assets": {
     "BTCEUR": {
-      "buys": 4,
-      "cash": "100.6531393806",
+      "buys": 5,
+      "cash": "81.4848947230",
       "closed_trades": 4,
-      "fees": "0.16",
+      "fees": "0.18",
       "halted": false,
-      "last_entry_slot": 3,
-      "last_price": "44638.34000000",
-      "last_quote_at": "2026-12-12T14:37:03.461000+00:00",
-      "last_seen_slot": 3,
-      "last_success_at": "2026-12-12T14:37:26.269751+00:00",
+      "last_entry_slot": 4,
+      "last_price": "44649.76000000",
+      "last_quote_at": "2026-12-12T14:52:18.446000+00:00",
+      "last_seen_slot": 4,
+      "last_success_at": "2026-12-12T14:52:32.739111+00:00",
       "max_dd": "0.001626743047272529695051565483",
       "peak": "100.7007142706000000",
-      "position": null,
+      "position": {
+        "entry_at": "2026-12-12T14:52:32.739111+00:00",
+        "entry_fee": "0.02",
+        "entry_price": "44672.09",
+        "entry_reference_price": "44649.76000000",
+        "estimated_loss": "1.0065103312",
+        "quantity": "0.00042864",
+        "slot_index": 4,
+        "stop": "42438.48"
+      },
       "realized_pnl": "0.6531393806",
-      "slippage": "0.0768193374000000"
+      "slippage": "0.0863908686000000"
     },
     "ETHEUR": {
-      "buys": 4,
-      "cash": "100.5388658706",
+      "buys": 5,
+      "cash": "81.3966293098",
       "closed_trades": 4,
-      "fees": "0.16",
+      "fees": "0.18",
       "halted": false,
-      "last_entry_slot": 3,
-      "last_price": "1366.93000000",
-      "last_quote_at": "2026-12-12T14:36:56.493000+00:00",
-      "last_seen_slot": 3,
-      "last_success_at": "2026-12-12T14:37:27.626645+00:00",
+      "last_entry_slot": 4,
+      "last_price": "1368.03000000",
+      "last_quote_at": "2026-12-12T14:52:18.351000+00:00",
+      "last_seen_slot": 4,
+      "last_success_at": "2026-12-12T14:52:33.987963+00:00",
       "max_dd": "0.001373561792875400273575662875",
       "peak": "100.5747722920000000",
-      "position": null,
+      "position": {
+        "entry_at": "2026-12-12T14:52:33.987963+00:00",
+        "entry_fee": "0.02",
+        "entry_price": "1368.72",
+        "entry_reference_price": "1368.03000000",
+        "estimated_loss": "1.0053884990",
+        "quantity": "0.01397089",
+        "slot_index": 4,
+        "stop": "1300.28"
+      },
       "realized_pnl": "0.5388658706",
-      "slippage": "0.0772348334000000"
+      "slippage": "0.0868747475000000"
     },
     "SOLEUR": {
-      "buys": 4,
-      "cash": "100.6594223485",
+      "buys": 5,
+      "cash": "81.5791722602",
       "closed_trades": 4,
-      "fees": "0.16",
+      "fees": "0.18",
       "halted": false,
-      "last_entry_slot": 3,
-      "last_price": "54.01000000",
-      "last_quote_at": "2026-12-12T14:36:24.639000+00:00",
-      "last_seen_slot": 3,
-      "last_success_at": "2026-12-12T14:37:29.012613+00:00",
+      "last_entry_slot": 4,
+      "last_price": "54.00000000",
+      "last_quote_at": "2026-12-12T14:52:24.405000+00:00",
+      "last_seen_slot": 4,
+      "last_success_at": "2026-12-12T14:52:35.247161+00:00",
       "max_dd": "0.002610540029449976049213284001",
       "peak": "100.7483418292000000",
-      "position": null,
+      "position": {
+        "entry_at": "2026-12-12T14:52:35.247161+00:00",
+        "entry_fee": "0.02",
+        "entry_price": "54.03",
+        "entry_reference_price": "54.00000000",
+        "estimated_loss": "1.0065942114",
+        "quantity": "0.35277161",
+        "slot_index": 4,
+        "stop": "51.32"
+      },
       "realized_pnl": "0.6594223485",
-      "slippage": "0.0864470064000000"
+      "slippage": "0.0970301547000000"
     }
   },
   "gaps": [
@@ -99,7 +126,7 @@
       "symbol": "SOLEUR"
     }
   ],
-  "last_tick_at": "2026-12-12T14:37:24.710560+00:00",
+  "last_tick_at": "2026-12-12T14:52:31.484167+00:00",
   "last_tick_errors": 0,
   "quality_incomplete": true,
   "status": "running"
