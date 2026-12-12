@@ -307,6 +307,24 @@
       "slippage_eur": "0.0107305767000000",
       "slot_index": 2,
       "symbol": "SOLEUR"
+    },
+    {
+      "equity_before": "100.5239026636",
+      "estimated_loss_eur": "1.0052384737",
+      "fee": "0.02",
+      "kind": "achat_simule",
+      "notice": "SIMULATION — AUCUN ARGENT RÉEL",
+      "observed_at": "2026-12-12T08:53:05.897460+00:00",
+      "price": "1356.63",
+      "quantity": "0.01409313",
+      "quote_at": "2026-12-12T08:51:29.540000+00:00",
+      "reason": "creneau_programme",
+      "reference_price": "1355.95000000",
+      "slippage_eur": "0.0095833284000000",
+      "slot_index": 3,
+      "slot_start": "2026-12-12T08:48:41.653765+00:00",
+      "stop": "1288.79",
+      "symbol": "ETHEUR"
     }
   ]
 }

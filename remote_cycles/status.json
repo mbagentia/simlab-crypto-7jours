@@ -25,28 +25,37 @@
       "unresolved_position": false
     },
     "ETHEUR": {
-      "buys": 3,
-      "cash_eur": "100.5239026636",
+      "buys": 4,
+      "cash_eur": "81.3847397117",
       "closed_trades": 3,
-      "exposure_fraction": "0E+2",
+      "exposure_fraction": "0.1901558192534223689425948738",
       "halted": false,
       "initial_cash_eur": "100.00",
-      "last_observed_equity_eur": "100.5239026636",
-      "last_price_eur": "1354.74000000",
-      "last_quote_at": "2026-12-12T08:36:16.667000+00:00",
-      "last_success_at": "2026-12-12T08:37:26.505900+00:00",
+      "last_observed_equity_eur": "100.4943193352000000",
+      "last_price_eur": "1355.95000000",
+      "last_quote_at": "2026-12-12T08:51:29.540000+00:00",
+      "last_success_at": "2026-12-12T08:53:05.897460+00:00",
       "max_drawdown_observed_fraction": "0.001373561792875400273575662875",
-      "net_pnl_marked_eur": "0.5239026636",
-      "next_slot_at": "2026-12-12T08:48:41.653765+00:00",
-      "operations": 6,
-      "position": null,
-      "position_quantity": "0",
+      "net_pnl_marked_eur": "0.4943193352000000",
+      "next_slot_at": "2026-12-12T14:48:41.653765+00:00",
+      "operations": 7,
+      "position": {
+        "entry_at": "2026-12-12T08:53:05.897460+00:00",
+        "entry_fee": "0.02",
+        "entry_price": "1356.63",
+        "entry_reference_price": "1355.95000000",
+        "estimated_loss": "1.0052384737",
+        "quantity": "0.01409313",
+        "slot_index": 3,
+        "stop": "1288.79"
+      },
+      "position_quantity": "0.01409313",
       "realized_pnl_eur": "0.5239026636",
       "sales": 3,
-      "total_fees_eur": "0.12",
-      "total_slippage_eur": "0.0579272453000000",
-      "unrealized_pnl_eur": "0",
-      "unresolved_position": false
+      "total_fees_eur": "0.14",
+      "total_slippage_eur": "0.0675105737000000",
+      "unrealized_pnl_eur": "-0.0295833284000000",
+      "unresolved_position": true
     },
     "SOLEUR": {
       "buys": 3,
@@ -85,10 +94,35 @@
       "at": "2026-12-12T05:37:58.713739+00:00",
       "reason": "Dernier prix trop ancien ou futur",
       "symbol": "ETHEUR"
+    },
+    {
+      "at": "2026-12-12T08:53:03.112591+00:00",
+      "reason": "Dernier prix trop ancien ou futur",
+      "symbol": "BTCEUR"
+    },
+    {
+      "at": "2026-12-12T08:53:03.112591+00:00",
+      "reason": "Dernier prix trop ancien ou futur",
+      "symbol": "SOLEUR"
+    },
+    {
+      "at": "2026-12-12T08:53:37.354312+00:00",
+      "reason": "Dernier prix trop ancien ou futur",
+      "symbol": "BTCEUR"
+    },
+    {
+      "at": "2026-12-12T08:53:37.354312+00:00",
+      "reason": "Dernier prix trop ancien ou futur",
+      "symbol": "ETHEUR"
+    },
+    {
+      "at": "2026-12-12T08:53:37.354312+00:00",
+      "reason": "Dernier prix trop ancien ou futur",
+      "symbol": "SOLEUR"
     }
   ],
-  "last_tick_at": "2026-12-12T08:37:23.792143+00:00",
-  "last_tick_errors": 0,
+  "last_tick_at": "2026-12-12T08:53:37.354312+00:00",
+  "last_tick_errors": 3,
   "notice": "SIMULATION — AUCUN ARGENT RÉEL",
   "quality_incomplete": true,
   "started_at": "2026-12-11T14:48:41.653765+00:00",
