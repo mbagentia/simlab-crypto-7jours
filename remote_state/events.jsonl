@@ -13,3 +13,4 @@
 {"kind": "decision_bloquee", "notice": "SIMULATION — AUCUN ARGENT RÉEL", "observed_at": "2026-12-12T10:07:19.475706+00:00", "reason": "Dernier prix trop ancien ou futur", "symbol": "SOLEUR"}
 {"kind": "decision_bloquee", "notice": "SIMULATION — AUCUN ARGENT RÉEL", "observed_at": "2026-12-12T10:37:25.406881+00:00", "reason": "Dernier prix trop ancien ou futur", "symbol": "SOLEUR"}
 {"kind": "decision_bloquee", "notice": "SIMULATION — AUCUN ARGENT RÉEL", "observed_at": "2026-12-12T10:37:59.284541+00:00", "reason": "Dernier prix trop ancien ou futur", "symbol": "SOLEUR"}
+{"kind": "decision_bloquee", "notice": "SIMULATION — AUCUN ARGENT RÉEL", "observed_at": "2026-12-12T11:37:19.048635+00:00", "reason": "Dernier prix trop ancien ou futur", "symbol": "ETHEUR"}
