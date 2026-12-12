@@ -1,15 +1,15 @@
 {
   "notice": "SIMULATION — AUCUN ARGENT RÉEL",
-  "inspected_at": "2026-12-12T01:07:35.489127+00:00",
+  "inspected_at": "2026-12-12T01:22:32.401389+00:00",
   "experiment_id": "cycles_83dbc0cda241d67e60ceca88a695560ae915ade33887c60070fc877280881f25",
   "status": "running",
   "started_at": "2026-12-11T14:48:41.653765+00:00",
   "ends_at": "2026-12-16T20:27:48.892379+00:00",
-  "last_tick_at": "2026-12-12T01:07:29.766882+00:00",
+  "last_tick_at": "2026-12-12T01:22:26.096526+00:00",
   "quality_incomplete": false,
   "gaps": [],
   "last_tick_errors": 0,
-  "last_tick_age_seconds": 5.722245,
+  "last_tick_age_seconds": 6.304863,
   "stale_after_seconds": 1200,
   "scheduler_gap_count": 0,
   "persistence": {
@@ -34,13 +34,13 @@
       "total_fees_eur": "0.08",
       "total_slippage_eur": "0.0384647452000000",
       "position_quantity": "0",
-      "last_price_eur": "43945.14000000",
-      "last_quote_at": "2026-12-12T01:07:21.168000+00:00",
-      "quote_age_seconds": 14.321127,
-      "last_success_at": "2026-12-12T01:07:31.561906+00:00",
-      "last_success_age_seconds": 3.927221,
-      "observation_count": 44,
-      "validated_observation_count": 44,
+      "last_price_eur": "43912.36000000",
+      "last_quote_at": "2026-12-12T01:22:23.800000+00:00",
+      "quote_age_seconds": 8.601389,
+      "last_success_at": "2026-12-12T01:22:28.036194+00:00",
+      "last_success_age_seconds": 4.365195,
+      "observation_count": 45,
+      "validated_observation_count": 45,
       "failed_observation_count": 0,
       "last_observation_error": null,
       "accounting": {
@@ -103,24 +103,8 @@
       "next_slot_at": "2026-12-12T02:48:41.653765+00:00",
       "position": null,
       "decision_context": {
-        "code": "vente_simulee",
-        "text": "Une opération fictive est enregistrée au dernier passage.",
-        "event": {
-          "entry_at": "2026-12-11T20:52:33.501226+00:00",
-          "fee": "0.02",
-          "kind": "vente_simulee",
-          "notice": "SIMULATION — AUCUN ARGENT RÉEL",
-          "observed_at": "2026-12-12T01:07:31.561906+00:00",
-          "pnl_eur": "0.2822012208",
-          "price": "43923.16",
-          "quantity": "0.00044188",
-          "quote_at": "2026-12-12T01:07:21.168000+00:00",
-          "reason": "duree_maximale",
-          "reference_price": "43945.14000000",
-          "slippage_eur": "0.0097125224000000",
-          "slot_index": 1,
-          "symbol": "BTCEUR"
-        }
+        "code": "attente_creneau",
+        "text": "Portefeuille à plat ; prochain créneau indiqué : 2026-12-12T02:48:41.653765+00:00."
       }
     },
     "ETHEUR": {
@@ -135,13 +119,13 @@
       "total_fees_eur": "0.08",
       "total_slippage_eur": "0.0386691285000000",
       "position_quantity": "0",
-      "last_price_eur": "1350.35000000",
-      "last_quote_at": "2026-12-12T01:06:52.238000+00:00",
-      "quote_age_seconds": 43.251127,
-      "last_success_at": "2026-12-12T01:07:33.363917+00:00",
-      "last_success_age_seconds": 2.12521,
-      "observation_count": 44,
-      "validated_observation_count": 44,
+      "last_price_eur": "1347.59000000",
+      "last_quote_at": "2026-12-12T01:21:03.385000+00:00",
+      "quote_age_seconds": 89.016389,
+      "last_success_at": "2026-12-12T01:22:29.995316+00:00",
+      "last_success_age_seconds": 2.406073,
+      "observation_count": 45,
+      "validated_observation_count": 45,
       "failed_observation_count": 0,
       "last_observation_error": null,
       "accounting": {
@@ -204,24 +188,8 @@
       "next_slot_at": "2026-12-12T02:48:41.653765+00:00",
       "position": null,
       "decision_context": {
-        "code": "vente_simulee",
-        "text": "Une opération fictive est enregistrée au dernier passage.",
-        "event": {
-          "entry_at": "2026-12-11T20:52:35.389902+00:00",
-          "fee": "0.02",
-          "kind": "vente_simulee",
-          "notice": "SIMULATION — AUCUN ARGENT RÉEL",
-          "observed_at": "2026-12-12T01:07:33.363917+00:00",
-          "pnl_eur": "0.1680756496",
-          "price": "1349.67",
-          "quantity": "0.01429091",
-          "quote_at": "2026-12-12T01:06:52.238000+00:00",
-          "reason": "duree_maximale",
-          "reference_price": "1350.35000000",
-          "slippage_eur": "0.0097178188000000",
-          "slot_index": 1,
-          "symbol": "ETHEUR"
-        }
+        "code": "attente_creneau",
+        "text": "Portefeuille à plat ; prochain créneau indiqué : 2026-12-12T02:48:41.653765+00:00."
       }
     },
     "SOLEUR": {
@@ -236,13 +204,13 @@
       "total_fees_eur": "0.08",
       "total_slippage_eur": "0.0436652886000000",
       "position_quantity": "0",
-      "last_price_eur": "53.48000000",
-      "last_quote_at": "2026-12-12T01:07:27.467000+00:00",
-      "quote_age_seconds": 8.022127,
-      "last_success_at": "2026-12-12T01:07:35.205454+00:00",
-      "last_success_age_seconds": 0.283673,
-      "observation_count": 44,
-      "validated_observation_count": 44,
+      "last_price_eur": "53.34000000",
+      "last_quote_at": "2026-12-12T01:22:23.644000+00:00",
+      "quote_age_seconds": 8.757389,
+      "last_success_at": "2026-12-12T01:22:31.990138+00:00",
+      "last_success_age_seconds": 0.411251,
+      "observation_count": 45,
+      "validated_observation_count": 45,
       "failed_observation_count": 0,
       "last_observation_error": null,
       "accounting": {
@@ -305,24 +273,8 @@
       "next_slot_at": "2026-12-12T02:48:41.653765+00:00",
       "position": null,
       "decision_context": {
-        "code": "vente_simulee",
-        "text": "Une opération fictive est enregistrée au dernier passage.",
-        "event": {
-          "entry_at": "2026-12-11T20:52:37.257201+00:00",
-          "fee": "0.02",
-          "kind": "vente_simulee",
-          "notice": "SIMULATION — AUCUN ARGENT RÉEL",
-          "observed_at": "2026-12-12T01:07:35.205454+00:00",
-          "pnl_eur": "0.4479187230",
-          "price": "53.45",
-          "quantity": "0.36411845",
-          "quote_at": "2026-12-12T01:07:27.467000+00:00",
-          "reason": "duree_maximale",
-          "reference_price": "53.48000000",
-          "slippage_eur": "0.0109235535000000",
-          "slot_index": 1,
-          "symbol": "SOLEUR"
-        }
+        "code": "attente_creneau",
+        "text": "Portefeuille à plat ; prochain créneau indiqué : 2026-12-12T02:48:41.653765+00:00."
       }
     }
   },
