@@ -6,10 +6,10 @@
       "closed_trades": 0,
       "fees": "0",
       "halted": false,
-      "last_price": "44162.33000000",
-      "last_quote_at": "2026-12-12T06:22:17.573000+00:00",
+      "last_price": "44143.23000000",
+      "last_quote_at": "2026-12-12T06:37:11.708000+00:00",
       "last_signal_bar": "2026-12-11T00:00:00+00:00",
-      "last_success_at": "2026-12-12T06:22:22.567510+00:00",
+      "last_success_at": "2026-12-12T06:37:26.384104+00:00",
       "max_dd": "0",
       "peak": "100.00",
       "position": null
@@ -20,10 +20,10 @@
       "closed_trades": 0,
       "fees": "0",
       "halted": false,
-      "last_price": "1355.93000000",
-      "last_quote_at": "2026-12-12T06:22:10.011000+00:00",
+      "last_price": "1356.31000000",
+      "last_quote_at": "2026-12-12T06:37:15.551000+00:00",
       "last_signal_bar": "2026-12-11T00:00:00+00:00",
-      "last_success_at": "2026-12-12T06:22:24.391779+00:00",
+      "last_success_at": "2026-12-12T06:37:27.610537+00:00",
       "max_dd": "0",
       "peak": "100.00",
       "position": null
@@ -34,10 +34,10 @@
       "closed_trades": 0,
       "fees": "0",
       "halted": false,
-      "last_price": "53.83000000",
-      "last_quote_at": "2026-12-12T06:21:48.913000+00:00",
+      "last_price": "53.70000000",
+      "last_quote_at": "2026-12-12T06:37:11.706000+00:00",
       "last_signal_bar": "2026-12-11T00:00:00+00:00",
-      "last_success_at": "2026-12-12T06:22:26.197641+00:00",
+      "last_success_at": "2026-12-12T06:37:28.850170+00:00",
       "max_dd": "0",
       "peak": "100.00",
       "position": null
@@ -139,7 +139,7 @@
       "symbol": "ETHEUR"
     }
   ],
-  "last_tick_at": "2026-12-12T06:22:20.753850+00:00",
+  "last_tick_at": "2026-12-12T06:37:25.139280+00:00",
   "last_tick_errors": 0,
   "quality_incomplete": true,
   "status": "running"
