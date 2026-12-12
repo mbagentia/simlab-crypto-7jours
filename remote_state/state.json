@@ -6,10 +6,10 @@
       "closed_trades": 0,
       "fees": "0",
       "halted": false,
-      "last_price": "44056.37000000",
-      "last_quote_at": "2026-12-12T03:37:12.041000+00:00",
+      "last_price": "44006.26000000",
+      "last_quote_at": "2026-12-12T03:52:58.043000+00:00",
       "last_signal_bar": "2026-12-11T00:00:00+00:00",
-      "last_success_at": "2026-12-12T03:37:24.817226+00:00",
+      "last_success_at": "2026-12-12T03:53:04.064823+00:00",
       "max_dd": "0",
       "peak": "100.00",
       "position": null
@@ -20,10 +20,10 @@
       "closed_trades": 0,
       "fees": "0",
       "halted": false,
-      "last_price": "1351.51000000",
-      "last_quote_at": "2026-12-12T03:35:29.377000+00:00",
+      "last_price": "1350.95000000",
+      "last_quote_at": "2026-12-12T03:52:53.717000+00:00",
       "last_signal_bar": "2026-12-11T00:00:00+00:00",
-      "last_success_at": "2026-12-12T03:37:26.639783+00:00",
+      "last_success_at": "2026-12-12T03:53:05.896806+00:00",
       "max_dd": "0",
       "peak": "100.00",
       "position": null
@@ -34,10 +34,10 @@
       "closed_trades": 0,
       "fees": "0",
       "halted": false,
-      "last_price": "53.49000000",
-      "last_quote_at": "2026-12-12T03:37:15.635000+00:00",
+      "last_price": "53.46000000",
+      "last_quote_at": "2026-12-12T03:52:55.223000+00:00",
       "last_signal_bar": "2026-12-11T00:00:00+00:00",
-      "last_success_at": "2026-12-12T03:37:28.474005+00:00",
+      "last_success_at": "2026-12-12T03:53:07.733865+00:00",
       "max_dd": "0",
       "peak": "100.00",
       "position": null
@@ -117,9 +117,19 @@
       "reason": "absence_observations",
       "seconds": 40379.301988,
       "symbol": "ETHEUR"
+    },
+    {
+      "at": "2026-12-12T03:52:26.672270+00:00",
+      "reason": "Dernier prix trop ancien ou futur",
+      "symbol": "BTCEUR"
+    },
+    {
+      "at": "2026-12-12T03:52:26.672270+00:00",
+      "reason": "Dernier prix trop ancien ou futur",
+      "symbol": "ETHEUR"
     }
   ],
-  "last_tick_at": "2026-12-12T03:37:22.948573+00:00",
+  "last_tick_at": "2026-12-12T03:53:02.246100+00:00",
   "last_tick_errors": 0,
   "quality_incomplete": true,
   "status": "running"

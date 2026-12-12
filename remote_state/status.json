@@ -7,7 +7,7 @@
       "halted": false,
       "initial_cash_eur": "100.00",
       "last_observed_equity_eur": "100.00000000",
-      "last_quote_at": "2026-12-12T03:37:12.041000+00:00",
+      "last_quote_at": "2026-12-12T03:52:58.043000+00:00",
       "max_drawdown_daily_fraction": "0",
       "net_pnl_marked_eur": "0E-8",
       "position_quantity": "0",
@@ -21,7 +21,7 @@
       "halted": false,
       "initial_cash_eur": "100.00",
       "last_observed_equity_eur": "100.00000000",
-      "last_quote_at": "2026-12-12T03:35:29.377000+00:00",
+      "last_quote_at": "2026-12-12T03:52:53.717000+00:00",
       "max_drawdown_daily_fraction": "0",
       "net_pnl_marked_eur": "0E-8",
       "position_quantity": "0",
@@ -35,7 +35,7 @@
       "halted": false,
       "initial_cash_eur": "100.00",
       "last_observed_equity_eur": "100.00000000",
-      "last_quote_at": "2026-12-12T03:37:15.635000+00:00",
+      "last_quote_at": "2026-12-12T03:52:55.223000+00:00",
       "max_drawdown_daily_fraction": "0",
       "net_pnl_marked_eur": "0E-8",
       "position_quantity": "0",
@@ -119,9 +119,19 @@
       "reason": "absence_observations",
       "seconds": 40379.301988,
       "symbol": "ETHEUR"
+    },
+    {
+      "at": "2026-12-12T03:52:26.672270+00:00",
+      "reason": "Dernier prix trop ancien ou futur",
+      "symbol": "BTCEUR"
+    },
+    {
+      "at": "2026-12-12T03:52:26.672270+00:00",
+      "reason": "Dernier prix trop ancien ou futur",
+      "symbol": "ETHEUR"
     }
   ],
-  "last_tick_at": "2026-12-12T03:37:22.948573+00:00",
+  "last_tick_at": "2026-12-12T03:53:02.246100+00:00",
   "last_tick_errors": 0,
   "notice": "SIMULATION — AUCUN ARGENT RÉEL",
   "quality_incomplete": true,

@@ -2,3 +2,5 @@
 {"kind": "initialisation_sans_signal_historique", "notice": "SIMULATION — AUCUN ARGENT RÉEL", "observed_at": "2026-12-09T20:27:43.368300+00:00", "symbol": "ETHEUR"}
 {"kind": "initialisation_sans_signal_historique", "notice": "SIMULATION — AUCUN ARGENT RÉEL", "observed_at": "2026-12-09T20:27:43.368300+00:00", "symbol": "SOLEUR"}
 {"kind": "decision_bloquee", "notice": "SIMULATION — AUCUN ARGENT RÉEL", "observed_at": "2026-12-11T13:45:05.820835+00:00", "reason": "Dernier prix trop ancien ou futur", "symbol": "ETHEUR"}
+{"kind": "decision_bloquee", "notice": "SIMULATION — AUCUN ARGENT RÉEL", "observed_at": "2026-12-12T03:52:26.672270+00:00", "reason": "Dernier prix trop ancien ou futur", "symbol": "BTCEUR"}
+{"kind": "decision_bloquee", "notice": "SIMULATION — AUCUN ARGENT RÉEL", "observed_at": "2026-12-12T03:52:26.672270+00:00", "reason": "Dernier prix trop ancien ou futur", "symbol": "ETHEUR"}
