@@ -7,10 +7,10 @@
       "fees": "0.14",
       "halted": false,
       "last_entry_slot": 3,
-      "last_price": "44286.74000000",
-      "last_quote_at": "2026-12-12T12:52:21.768000+00:00",
+      "last_price": "44347.06000000",
+      "last_quote_at": "2026-12-12T13:07:19.942000+00:00",
       "last_seen_slot": 3,
-      "last_success_at": "2026-12-12T12:52:31.845129+00:00",
+      "last_success_at": "2026-12-12T13:07:25.527685+00:00",
       "max_dd": "0.001626743047272529695051565483",
       "peak": "100.7007142706000000",
       "position": {
@@ -28,29 +28,20 @@
     },
     "ETHEUR": {
       "buys": 4,
-      "cash": "81.3847397117",
-      "closed_trades": 3,
-      "fees": "0.14",
+      "cash": "100.5388658706",
+      "closed_trades": 4,
+      "fees": "0.16",
       "halted": false,
       "last_entry_slot": 3,
-      "last_price": "1360.53000000",
-      "last_quote_at": "2026-12-12T12:52:30.807000+00:00",
+      "last_price": "1361.22000000",
+      "last_quote_at": "2026-12-12T13:07:19.776000+00:00",
       "last_seen_slot": 3,
-      "last_success_at": "2026-12-12T12:52:33.080827+00:00",
+      "last_success_at": "2026-12-12T13:07:26.934284+00:00",
       "max_dd": "0.001373561792875400273575662875",
       "peak": "100.5747722920000000",
-      "position": {
-        "entry_at": "2026-12-12T08:53:05.897460+00:00",
-        "entry_fee": "0.02",
-        "entry_price": "1356.63",
-        "entry_reference_price": "1355.95000000",
-        "estimated_loss": "1.0052384737",
-        "quantity": "0.01409313",
-        "slot_index": 3,
-        "stop": "1288.79"
-      },
-      "realized_pnl": "0.5239026636",
-      "slippage": "0.0675105737000000"
+      "position": null,
+      "realized_pnl": "0.5388658706",
+      "slippage": "0.0772348334000000"
     },
     "SOLEUR": {
       "buys": 4,
@@ -59,10 +50,10 @@
       "fees": "0.14",
       "halted": false,
       "last_entry_slot": 3,
-      "last_price": "53.73000000",
-      "last_quote_at": "2026-12-12T12:52:24.499000+00:00",
+      "last_price": "53.79000000",
+      "last_quote_at": "2026-12-12T13:07:19.589000+00:00",
       "last_seen_slot": 3,
-      "last_success_at": "2026-12-12T12:52:34.327619+00:00",
+      "last_success_at": "2026-12-12T13:07:28.330346+00:00",
       "max_dd": "0.002610540029449976049213284001",
       "peak": "100.7483418292000000",
       "position": {
@@ -126,7 +117,7 @@
       "symbol": "SOLEUR"
     }
   ],
-  "last_tick_at": "2026-12-12T12:52:30.609150+00:00",
+  "last_tick_at": "2026-12-12T13:07:24.130285+00:00",
   "last_tick_errors": 0,
   "quality_incomplete": true,
   "status": "running"

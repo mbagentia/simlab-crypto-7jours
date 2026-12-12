@@ -361,6 +361,22 @@
       "slot_start": "2026-12-12T08:48:41.653765+00:00",
       "stop": "51.00",
       "symbol": "SOLEUR"
+    },
+    {
+      "entry_at": "2026-12-12T08:53:05.897460+00:00",
+      "fee": "0.02",
+      "kind": "vente_simulee",
+      "notice": "SIMULATION — AUCUN ARGENT RÉEL",
+      "observed_at": "2026-12-12T13:07:26.934284+00:00",
+      "pnl_eur": "0.0149632070",
+      "price": "1360.53",
+      "quantity": "0.01409313",
+      "quote_at": "2026-12-12T13:07:19.776000+00:00",
+      "reason": "duree_maximale",
+      "reference_price": "1361.22000000",
+      "slippage_eur": "0.0097242597000000",
+      "slot_index": 3,
+      "symbol": "ETHEUR"
     }
   ]
 }

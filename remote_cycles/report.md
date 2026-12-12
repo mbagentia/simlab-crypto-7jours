@@ -3,13 +3,13 @@
 Expérience séparée : achats toutes les six heures, détention quatre heures au plus hors retard d'observation.
 
 Statut : **running** ; début : 2026-12-11T14:48:41.653765+00:00 ; fin : 2026-12-16T20:27:48.892379+00:00.
-Dernier passage : 2026-12-12T12:52:30.609150+00:00 ; erreurs courantes : 0.
+Dernier passage : 2026-12-12T13:07:24.130285+00:00 ; erreurs courantes : 0.
 
 | Actif | Valeur | Gain/perte net marqué | Réalisé | Latent | Frais | Slippage et arrondi | Achats | Ventes | Opérations |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| BTCEUR | 100.6441 EUR | 0.6441 EUR | 0.6363 EUR | 0.0078 EUR | 0.1400 EUR | 0.0672 EUR | 4 | 3 | 7 |
-| ETHEUR | 100.5589 EUR | 0.5589 EUR | 0.5239 EUR | 0.0350 EUR | 0.1400 EUR | 0.0675 EUR | 4 | 3 | 7 |
-| SOLEUR | 100.6474 EUR | 0.6474 EUR | 0.6532 EUR | -0.0058 EUR | 0.1400 EUR | 0.0758 EUR | 4 | 3 | 7 |
+| BTCEUR | 100.6702 EUR | 0.6702 EUR | 0.6363 EUR | 0.0339 EUR | 0.1400 EUR | 0.0672 EUR | 4 | 3 | 7 |
+| ETHEUR | 100.5389 EUR | 0.5389 EUR | 0.5389 EUR | 0.0000 EUR | 0.1600 EUR | 0.0772 EUR | 4 | 4 | 8 |
+| SOLEUR | 100.6688 EUR | 0.6688 EUR | 0.6532 EUR | 0.0155 EUR | 0.1400 EUR | 0.0758 EUR | 4 | 3 | 7 |
 
 Les frais et le slippage sont déjà déduits du résultat net. Le latent inclut les frais d'entrée, sans frais de vente futurs inventés.
 Le slippage indiqué inclut l'arrondi au tick. La valeur d'une position ouverte est marquée au dernier prix observé, pas encaissée.
