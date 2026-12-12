@@ -1,7 +1,7 @@
 # SIMULATION — AUCUN ARGENT RÉEL
 
 Contrôle des cycles : **ok**.
-Inspection UTC : 2026-12-12T13:52:32.786421+00:00. Dernier passage : 2026-12-12T13:52:28.240891+00:00.
+Inspection UTC : 2026-12-12T14:07:30.325981+00:00. Dernier passage : 2026-12-12T14:07:24.829240+00:00.
 Fin : 2026-12-16T20:27:48.892379+00:00. Historique incomplet : **True**.
 
 | Actif | Portefeuille | Gain/perte net | Réalisé | Latent | Frais | Slippage et arrondis | Achats | Ventes | Cycles clôturés |
@@ -12,15 +12,15 @@ Fin : 2026-12-16T20:27:48.892379+00:00. Historique incomplet : **True**.
 
 Les coûts sont déjà inclus dans le gain/perte net. Opérations = achats + ventes.
 
-- **Bitcoin** : 100.6531393806 EUR en liquidités ; quantité détenue 0. Dernier prix 44401.57000000 EUR au 2026-12-12T13:52:27.773000+00:00.
+- **Bitcoin** : 100.6531393806 EUR en liquidités ; quantité détenue 0. Dernier prix 44488.50000000 EUR au 2026-12-12T14:07:17.533000+00:00.
   Portefeuille à plat ; prochain créneau indiqué : 2026-12-12T14:48:41.653765+00:00. Prochain créneau : 2026-12-12T14:48:41.653765+00:00.
   Dernier achat : 2026-12-12T09:07:30.089179+00:00, quantité 0.00043293, prix simulé 44222.54 EUR, frais 0.02 EUR.
   Dernière vente : 2026-12-12T13:22:32.709682+00:00, quantité 0.00043293, prix simulé 44353.86 EUR, frais 0.02 EUR.
-- **Ethereum** : 100.5388658706 EUR en liquidités ; quantité détenue 0. Dernier prix 1362.00000000 EUR au 2026-12-12T13:52:13.274000+00:00.
+- **Ethereum** : 100.5388658706 EUR en liquidités ; quantité détenue 0. Dernier prix 1365.19000000 EUR au 2026-12-12T14:06:51.264000+00:00.
   Portefeuille à plat ; prochain créneau indiqué : 2026-12-12T14:48:41.653765+00:00. Prochain créneau : 2026-12-12T14:48:41.653765+00:00.
   Dernier achat : 2026-12-12T08:53:05.897460+00:00, quantité 0.01409313, prix simulé 1356.63 EUR, frais 0.02 EUR.
   Dernière vente : 2026-12-12T13:07:26.934284+00:00, quantité 0.01409313, prix simulé 1360.53 EUR, frais 0.02 EUR.
-- **Solana** : 100.6594223485 EUR en liquidités ; quantité détenue 0. Dernier prix 53.74000000 EUR au 2026-12-12T13:52:27.770000+00:00.
+- **Solana** : 100.6594223485 EUR en liquidités ; quantité détenue 0. Dernier prix 53.92000000 EUR au 2026-12-12T14:07:29.874000+00:00.
   Portefeuille à plat ; prochain créneau indiqué : 2026-12-12T14:48:41.653765+00:00. Prochain créneau : 2026-12-12T14:48:41.653765+00:00.
   Dernier achat : 2026-12-12T09:07:32.558497+00:00, quantité 0.35534274, prix simulé 53.69 EUR, frais 0.02 EUR.
   Dernière vente : 2026-12-12T13:22:36.371798+00:00, quantité 0.35534274, prix simulé 53.82 EUR, frais 0.02 EUR.
