@@ -1,16 +1,16 @@
 {
   "notice": "SIMULATION — AUCUN ARGENT RÉEL",
-  "inspected_at": "2026-12-12T10:22:29.804830+00:00",
+  "inspected_at": "2026-12-12T10:38:40.875081+00:00",
   "experiment_id": "week_2b3c20b41b2fe5747b7821a2fa4837970612a5a5bc3affe4e2641de6282c0134",
   "started_at": "2026-12-09T20:27:48.892379+00:00",
   "ends_at": "2026-12-16T20:27:48.892379+00:00",
   "status": "running",
-  "last_tick_at": "2026-12-12T10:22:21.874113+00:00",
-  "last_tick_age_seconds": 7.930717,
+  "last_tick_at": "2026-12-12T10:37:59.284541+00:00",
+  "last_tick_age_seconds": 41.59054,
   "stale_after_seconds": 1200,
   "quality_incomplete": true,
   "scheduler_gap_count": 3,
-  "last_tick_errors": 0,
+  "last_tick_errors": 1,
   "persistence": {
     "sqlite_integrity_ok": true,
     "freeze_export_matches": true,
@@ -29,13 +29,13 @@
       "net_pnl_percent": "0.000000",
       "total_fees_eur": "0",
       "position_quantity": "0",
-      "last_price_eur": "44288.44000000",
-      "last_quote_at": "2026-12-12T10:22:21.570000+00:00",
-      "quote_age_seconds": 8.23483,
-      "last_success_at": "2026-12-12T10:22:23.159313+00:00",
-      "last_success_age_seconds": 6.645517,
-      "observation_count": 93,
-      "validated_observation_count": 90,
+      "last_price_eur": "44230.79000000",
+      "last_quote_at": "2026-12-12T10:37:50.077000+00:00",
+      "quote_age_seconds": 50.798081,
+      "last_success_at": "2026-12-12T10:38:00.535853+00:00",
+      "last_success_age_seconds": 40.339228,
+      "observation_count": 95,
+      "validated_observation_count": 92,
       "failed_observation_count": 3,
       "last_observation_error": null,
       "accounting": {
@@ -68,9 +68,9 @@
       "observed_market_variation": {
         "first_price_eur": "45609.74000000",
         "first_quote_at": "2026-12-09T20:27:43.693000+00:00",
-        "last_price_eur": "44288.44000000",
-        "last_quote_at": "2026-12-12T10:22:21.570000+00:00",
-        "price_change_percent": "-2.896968936898127461371189570",
+        "last_price_eur": "44230.79000000",
+        "last_quote_at": "2026-12-12T10:37:50.077000+00:00",
+        "price_change_percent": "-3.023367377231266830286688760",
         "notice": "Variation de deux prix observés, sans frais ni portefeuille de référence simulé."
       },
       "decision_context": {
@@ -87,13 +87,13 @@
       "net_pnl_percent": "0.000000",
       "total_fees_eur": "0",
       "position_quantity": "0",
-      "last_price_eur": "1357.51000000",
-      "last_quote_at": "2026-12-12T10:22:12.589000+00:00",
-      "quote_age_seconds": 17.21583,
-      "last_success_at": "2026-12-12T10:22:24.405730+00:00",
-      "last_success_age_seconds": 5.3991,
-      "observation_count": 93,
-      "validated_observation_count": 89,
+      "last_price_eur": "1356.86000000",
+      "last_quote_at": "2026-12-12T10:37:28.507000+00:00",
+      "quote_age_seconds": 72.368081,
+      "last_success_at": "2026-12-12T10:38:01.777115+00:00",
+      "last_success_age_seconds": 39.097966,
+      "observation_count": 95,
+      "validated_observation_count": 91,
       "failed_observation_count": 4,
       "last_observation_error": null,
       "accounting": {
@@ -126,9 +126,9 @@
       "observed_market_variation": {
         "first_price_eur": "1363.02000000",
         "first_quote_at": "2026-12-09T20:27:44.135000+00:00",
-        "last_price_eur": "1357.51000000",
-        "last_quote_at": "2026-12-12T10:22:12.589000+00:00",
-        "price_change_percent": "-0.4042493873897668412789247400",
+        "last_price_eur": "1356.86000000",
+        "last_quote_at": "2026-12-12T10:37:28.507000+00:00",
+        "price_change_percent": "-0.4519376091326612962392334700",
         "notice": "Variation de deux prix observés, sans frais ni portefeuille de référence simulé."
       },
       "decision_context": {
@@ -147,13 +147,13 @@
       "position_quantity": "0",
       "last_price_eur": "53.80000000",
       "last_quote_at": "2026-12-12T10:22:10.333000+00:00",
-      "quote_age_seconds": 19.47183,
+      "quote_age_seconds": 990.542081,
       "last_success_at": "2026-12-12T10:22:25.682012+00:00",
-      "last_success_age_seconds": 4.122818,
-      "observation_count": 93,
+      "last_success_age_seconds": 975.193069,
+      "observation_count": 95,
       "validated_observation_count": 90,
-      "failed_observation_count": 3,
-      "last_observation_error": null,
+      "failed_observation_count": 5,
+      "last_observation_error": "Dernier prix trop ancien ou futur",
       "accounting": {
         "checks": {
           "event_amounts_valid": true,
@@ -190,16 +190,25 @@
         "notice": "Variation de deux prix observés, sans frais ni portefeuille de référence simulé."
       },
       "decision_context": {
-        "code": "pas_de_croisement_haussier",
-        "text": "La dernière clôture conservée ne présente pas de croisement haussier exploitable."
+        "code": "decision_bloquee",
+        "text": "Le journal du dernier passage indique : decision_bloquee",
+        "event": {
+          "kind": "decision_bloquee",
+          "notice": "SIMULATION — AUCUN ARGENT RÉEL",
+          "observed_at": "2026-12-12T10:37:59.284541+00:00",
+          "reason": "Dernier prix trop ancien ou futur",
+          "symbol": "SOLEUR"
+        }
       }
     }
   },
-  "current_issues": [],
+  "current_issues": [
+    "erreurs_au_dernier_passage"
+  ],
   "limitations": [
     "Les interruptions déjà enregistrées ne sont pas effacées.",
     "La variation du prix de marché n'est pas le rendement du portefeuille.",
     "L'absence de croisement dans le dernier relevé ne prouve pas l'absence d'opportunités pendant les interruptions."
   ],
-  "current_health": "ok"
+  "current_health": "degraded"
 }

@@ -6,10 +6,10 @@
       "closed_trades": 0,
       "fees": "0",
       "halted": false,
-      "last_price": "44288.44000000",
-      "last_quote_at": "2026-12-12T10:22:21.570000+00:00",
+      "last_price": "44230.79000000",
+      "last_quote_at": "2026-12-12T10:37:50.077000+00:00",
       "last_signal_bar": "2026-12-11T00:00:00+00:00",
-      "last_success_at": "2026-12-12T10:22:23.159313+00:00",
+      "last_success_at": "2026-12-12T10:38:00.535853+00:00",
       "max_dd": "0",
       "peak": "100.00",
       "position": null
@@ -20,10 +20,10 @@
       "closed_trades": 0,
       "fees": "0",
       "halted": false,
-      "last_price": "1357.51000000",
-      "last_quote_at": "2026-12-12T10:22:12.589000+00:00",
+      "last_price": "1356.86000000",
+      "last_quote_at": "2026-12-12T10:37:28.507000+00:00",
       "last_signal_bar": "2026-12-11T00:00:00+00:00",
-      "last_success_at": "2026-12-12T10:22:24.405730+00:00",
+      "last_success_at": "2026-12-12T10:38:01.777115+00:00",
       "max_dd": "0",
       "peak": "100.00",
       "position": null
@@ -162,10 +162,20 @@
       "at": "2026-12-12T10:07:19.475706+00:00",
       "reason": "Dernier prix trop ancien ou futur",
       "symbol": "SOLEUR"
+    },
+    {
+      "at": "2026-12-12T10:37:25.406881+00:00",
+      "reason": "Dernier prix trop ancien ou futur",
+      "symbol": "SOLEUR"
+    },
+    {
+      "at": "2026-12-12T10:37:59.284541+00:00",
+      "reason": "Dernier prix trop ancien ou futur",
+      "symbol": "SOLEUR"
     }
   ],
-  "last_tick_at": "2026-12-12T10:22:21.874113+00:00",
-  "last_tick_errors": 0,
+  "last_tick_at": "2026-12-12T10:37:59.284541+00:00",
+  "last_tick_errors": 1,
   "quality_incomplete": true,
   "status": "running"
 }

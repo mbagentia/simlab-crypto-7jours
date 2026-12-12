@@ -4,15 +4,15 @@
       "buys": 4,
       "cash_eur": "81.4710227708",
       "closed_trades": 3,
-      "exposure_fraction": "0.1905095054239012572064180342",
+      "exposure_fraction": "0.1902985412245057111922516393",
       "halted": false,
       "initial_cash_eur": "100.00",
-      "last_observed_equity_eur": "100.6448171000000000",
-      "last_price_eur": "44288.44000000",
-      "last_quote_at": "2026-12-12T10:22:21.570000+00:00",
-      "last_success_at": "2026-12-12T10:22:27.049253+00:00",
+      "last_observed_equity_eur": "100.6185945299000000",
+      "last_price_eur": "44227.87000000",
+      "last_quote_at": "2026-12-12T10:38:06.699000+00:00",
+      "last_success_at": "2026-12-12T10:38:38.148000+00:00",
       "max_drawdown_observed_fraction": "0.001626743047272529695051565483",
-      "net_pnl_marked_eur": "0.6448171000000000",
+      "net_pnl_marked_eur": "0.6185945299000000",
       "next_slot_at": "2026-12-12T14:48:41.653765+00:00",
       "operations": 7,
       "position": {
@@ -30,22 +30,22 @@
       "sales": 3,
       "total_fees_eur": "0.14",
       "total_slippage_eur": "0.0672126207000000",
-      "unrealized_pnl_eur": "0.0085300870000000",
+      "unrealized_pnl_eur": "-0.0176924831000000",
       "unresolved_position": true
     },
     "ETHEUR": {
       "buys": 4,
       "cash_eur": "81.3847397117",
       "closed_trades": 3,
-      "exposure_fraction": "0.1903942481147714151098871936",
+      "exposure_fraction": "0.1902716450949900387508991540",
       "halted": false,
       "initial_cash_eur": "100.00",
-      "last_observed_equity_eur": "100.5239149082000000",
-      "last_price_eur": "1358.05000000",
-      "last_quote_at": "2026-12-12T10:22:24.843000+00:00",
-      "last_success_at": "2026-12-12T10:22:28.295566+00:00",
+      "last_observed_equity_eur": "100.5086943278000000",
+      "last_price_eur": "1356.97000000",
+      "last_quote_at": "2026-12-12T10:38:06.700000+00:00",
+      "last_success_at": "2026-12-12T10:38:39.395448+00:00",
       "max_drawdown_observed_fraction": "0.001373561792875400273575662875",
-      "net_pnl_marked_eur": "0.5239149082000000",
+      "net_pnl_marked_eur": "0.5086943278000000",
       "next_slot_at": "2026-12-12T14:48:41.653765+00:00",
       "operations": 7,
       "position": {
@@ -63,7 +63,7 @@
       "sales": 3,
       "total_fees_eur": "0.14",
       "total_slippage_eur": "0.0675105737000000",
-      "unrealized_pnl_eur": "0.0000122446000000",
+      "unrealized_pnl_eur": "-0.0152083358000000",
       "unresolved_position": true
     },
     "SOLEUR": {
@@ -137,10 +137,20 @@
       "at": "2026-12-12T08:53:37.354312+00:00",
       "reason": "Dernier prix trop ancien ou futur",
       "symbol": "SOLEUR"
+    },
+    {
+      "at": "2026-12-12T10:38:03.106556+00:00",
+      "reason": "Dernier prix trop ancien ou futur",
+      "symbol": "SOLEUR"
+    },
+    {
+      "at": "2026-12-12T10:38:36.908911+00:00",
+      "reason": "Dernier prix trop ancien ou futur",
+      "symbol": "SOLEUR"
     }
   ],
-  "last_tick_at": "2026-12-12T10:22:25.794385+00:00",
-  "last_tick_errors": 0,
+  "last_tick_at": "2026-12-12T10:38:36.908911+00:00",
+  "last_tick_errors": 1,
   "notice": "SIMULATION — AUCUN ARGENT RÉEL",
   "quality_incomplete": true,
   "started_at": "2026-12-11T14:48:41.653765+00:00",

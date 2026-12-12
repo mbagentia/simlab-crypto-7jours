@@ -7,7 +7,7 @@
       "halted": false,
       "initial_cash_eur": "100.00",
       "last_observed_equity_eur": "100.00000000",
-      "last_quote_at": "2026-12-12T10:22:21.570000+00:00",
+      "last_quote_at": "2026-12-12T10:37:50.077000+00:00",
       "max_drawdown_daily_fraction": "0",
       "net_pnl_marked_eur": "0E-8",
       "position_quantity": "0",
@@ -21,7 +21,7 @@
       "halted": false,
       "initial_cash_eur": "100.00",
       "last_observed_equity_eur": "100.00000000",
-      "last_quote_at": "2026-12-12T10:22:12.589000+00:00",
+      "last_quote_at": "2026-12-12T10:37:28.507000+00:00",
       "max_drawdown_daily_fraction": "0",
       "net_pnl_marked_eur": "0E-8",
       "position_quantity": "0",
@@ -164,10 +164,20 @@
       "at": "2026-12-12T10:07:19.475706+00:00",
       "reason": "Dernier prix trop ancien ou futur",
       "symbol": "SOLEUR"
+    },
+    {
+      "at": "2026-12-12T10:37:25.406881+00:00",
+      "reason": "Dernier prix trop ancien ou futur",
+      "symbol": "SOLEUR"
+    },
+    {
+      "at": "2026-12-12T10:37:59.284541+00:00",
+      "reason": "Dernier prix trop ancien ou futur",
+      "symbol": "SOLEUR"
     }
   ],
-  "last_tick_at": "2026-12-12T10:22:21.874113+00:00",
-  "last_tick_errors": 0,
+  "last_tick_at": "2026-12-12T10:37:59.284541+00:00",
+  "last_tick_errors": 1,
   "notice": "SIMULATION — AUCUN ARGENT RÉEL",
   "quality_incomplete": true,
   "started_at": "2026-12-09T20:27:48.892379+00:00",
